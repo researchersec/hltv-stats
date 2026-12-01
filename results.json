@@ -1,5 +1,3497 @@
 [
   {
+    "match-id": 2400610,
+    "url": "https://hltv.org/matches/2400610/ninjas-in-pyjamas-vs-natus-vincere-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Ninjas in Pyjamas",
+    "team2": "Natus Vincere",
+    "team1-id": 4411,
+    "team2-id": 4608,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Ninjas in Pyjamas",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Natus Vincere",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 0:3)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Ninjas in Pyjamas",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Natus Vincere",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:3)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Ninjas in Pyjamas",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Natus Vincere",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400611,
+    "url": "https://hltv.org/matches/2400611/100-thieves-vs-parivision-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "100 Thieves",
+    "team2": "PARIVISION",
+    "team1-id": 8474,
+    "team2-id": 12467,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "100 Thieves",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PARIVISION",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "100 Thieves",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PARIVISION",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 5:7) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "100 Thieves",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "PARIVISION",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400608,
+    "url": "https://hltv.org/matches/2400608/astralis-vs-the-mongolz-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Astralis",
+    "team2": "The MongolZ",
+    "team1-id": 6665,
+    "team2-id": 6248,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Astralis",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "The MongolZ",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Astralis",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "The MongolZ",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 2:5)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Astralis",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "The MongolZ",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400609,
+    "url": "https://hltv.org/matches/2400609/flyquest-vs-eternal-fire-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "FlyQuest",
+    "team2": "Eternal Fire",
+    "team1-id": 12774,
+    "team2-id": 11251,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "FlyQuest",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Eternal Fire",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:3)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "FlyQuest",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Eternal Fire",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 6:4)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "FlyQuest",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Eternal Fire",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400606,
+    "url": "https://hltv.org/matches/2400606/1win-vs-nemiga-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "1win",
+    "team2": "Nemiga",
+    "team1-id": 10621,
+    "team2-id": 7969,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "1win",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Nemiga",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "1win",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Nemiga",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:0)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "1win",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Nemiga",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:0)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400607,
+    "url": "https://hltv.org/matches/2400607/liquid-vs-mibr-pgl-major-singapore-2026-stage-2",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Liquid",
+    "team2": "MIBR",
+    "team1-id": 5973,
+    "team2-id": 9215,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400892,
+    "url": "https://hltv.org/matches/2400892/ttg-vs-oldboys-fr-esea-advanced-season-59-europe",
+    "date": "2026-11-29",
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": "TTG",
+    "team2": "OldBoys FR",
+    "team1-id": 14119,
+    "team2-id": 13710,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "TTG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "OldBoys FR",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "TTG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "OldBoys FR",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "TTG",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "OldBoys FR",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400676,
+    "url": "https://hltv.org/matches/2400676/hype-tech-vs-lunacy-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Hype Tech",
+    "team2": "Lunacy",
+    "team1-id": 14147,
+    "team2-id": 14124,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Hype Tech",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:3)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Hype Tech",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Hype Tech",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400893,
+    "url": "https://hltv.org/matches/2400893/falcons-force-vs-oldboys-pl-esea-advanced-season-59-europe",
+    "date": "2026-11-29",
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": "Falcons Force",
+    "team2": "OLDBOYS PL",
+    "team1-id": 13321,
+    "team2-id": 13524,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Falcons Force",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "OLDBOYS PL",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:3)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Falcons Force",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "OLDBOYS PL",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Falcons Force",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "OLDBOYS PL",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400894,
+    "url": "https://hltv.org/matches/2400894/jumbo-vs-zotix-esea-advanced-season-59-europe",
+    "date": "2026-11-29",
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": "JUMBO",
+    "team2": "ZOTIX",
+    "team1-id": 13238,
+    "team2-id": 13797,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "JUMBO",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ZOTIX",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "JUMBO",
+          "score": "12",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ZOTIX",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 7:5) (0:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "JUMBO",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ZOTIX",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400895,
+    "url": "https://hltv.org/matches/2400895/fire-flux-vs-bangaranga-esea-advanced-season-59-europe",
+    "date": "2026-11-29",
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": "Fire Flux",
+    "team2": "BANGARANGA",
+    "team1-id": 12960,
+    "team2-id": 14162,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BANGARANGA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 4:8)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BANGARANGA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 4:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BANGARANGA",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400821,
+    "url": "https://hltv.org/matches/2400821/mouz-nxt-vs-lfo-10-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "MOUZ NXT",
+    "team2": "LFO 10",
+    "team1-id": 11176,
+    "team2-id": 14084,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "MOUZ NXT",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 10:2)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "MOUZ NXT",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 9:3) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "MOUZ NXT",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400705,
+    "url": "https://hltv.org/matches/2400705/betclic-vs-alliance-rog-journey-winter-2026",
+    "date": "2026-11-29",
+    "event": "ROG JOURNEY Winter 2026",
+    "team1": "Betclic",
+    "team2": "Alliance",
+    "team1-id": 12916,
+    "team2-id": 12474,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Betclic",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Betclic",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Betclic",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:3)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400675,
+    "url": "https://hltv.org/matches/2400675/leo-vs-spirit-academy-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Leo",
+    "team2": "Spirit Academy",
+    "team1-id": 11446,
+    "team2-id": 7900,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Leo",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spirit Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 3:8)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Leo",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spirit Academy",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Leo",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spirit Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 2:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400703,
+    "url": "https://hltv.org/matches/2400703/fnatic-vs-alliance-rog-journey-winter-2026",
+    "date": "2026-11-29",
+    "event": "ROG JOURNEY Winter 2026",
+    "team1": "fnatic",
+    "team2": "Alliance",
+    "team1-id": 4623,
+    "team2-id": 12474,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "fnatic",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 5:7)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "fnatic",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "fnatic",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400820,
+    "url": "https://hltv.org/matches/2400820/donstu-vs-honvd-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "DONSTU",
+    "team2": "Honvéd",
+    "team1-id": 13714,
+    "team2-id": 11110,
+    "team1score": 1,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "DONSTU",
+          "score": "1",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Honvéd",
+          "score": "0",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "DONSTU",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Honvéd",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "DONSTU",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Honvéd",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400819,
+    "url": "https://hltv.org/matches/2400819/spirit-academy-vs-lunacy-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Spirit Academy",
+    "team2": "Lunacy",
+    "team1-id": 7900,
+    "team2-id": 14124,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Spirit Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Spirit Academy",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 1:5)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Spirit Academy",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lunacy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 3:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400610,
+    "url": "https://hltv.org/matches/2400610/ninjas-in-pyjamas-vs-natus-vincere-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Ninjas in Pyjamas",
+    "team2": "Natus Vincere",
+    "team1-id": 4411,
+    "team2-id": 4608,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400674,
+    "url": "https://hltv.org/matches/2400674/black-phoenix-vs-noir-verse-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Black Phoenix",
+    "team2": "Noir Verse",
+    "team1-id": 13924,
+    "team2-id": 13877,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Black Phoenix",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Noir Verse",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 1:6)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Black Phoenix",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Noir Verse",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Black Phoenix",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Noir Verse",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 4:6)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400611,
+    "url": "https://hltv.org/matches/2400611/100-thieves-vs-parivision-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "100 Thieves",
+    "team2": "PARIVISION",
+    "team1-id": 8474,
+    "team2-id": 12467,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400704,
+    "url": "https://hltv.org/matches/2400704/brute-vs-betclic-rog-journey-winter-2026",
+    "date": "2026-11-29",
+    "event": "ROG JOURNEY Winter 2026",
+    "team1": "BRUTE",
+    "team2": "Betclic",
+    "team1-id": 9139,
+    "team2-id": 12916,
+    "team1score": 0,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "BRUTE",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Betclic",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400702,
+    "url": "https://hltv.org/matches/2400702/betclic-vs-alliance-rog-journey-winter-2026",
+    "date": "2026-11-29",
+    "event": "ROG JOURNEY Winter 2026",
+    "team1": "Betclic",
+    "team2": "Alliance",
+    "team1-id": 12916,
+    "team2-id": 12474,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Betclic",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Betclic",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 5:7) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Betclic",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Alliance",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 4:7)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400818,
+    "url": "https://hltv.org/matches/2400818/maybe-vs-saw-youngsters-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "MAYBE",
+    "team2": "SAW Youngsters",
+    "team1-id": 13945,
+    "team2-id": 11248,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "MAYBE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "SAW Youngsters",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:0)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "MAYBE",
+          "score": "14",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "SAW Youngsters",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 8:4) (2:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "MAYBE",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "SAW Youngsters",
+          "score": "13",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 8:4) (4:1)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400608,
+    "url": "https://hltv.org/matches/2400608/astralis-vs-the-mongolz-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Astralis",
+    "team2": "The MongolZ",
+    "team1-id": 6665,
+    "team2-id": 6248,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400609,
+    "url": "https://hltv.org/matches/2400609/flyquest-vs-eternal-fire-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "FlyQuest",
+    "team2": "Eternal Fire",
+    "team1-id": 12774,
+    "team2-id": 11251,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400673,
+    "url": "https://hltv.org/matches/2400673/aimclub-vs-xmeta-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "aimclub",
+    "team2": "XMETA",
+    "team1-id": 6810,
+    "team2-id": 14103,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "aimclub",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "XMETA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 6:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "aimclub",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "XMETA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 4:5)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "aimclub",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "XMETA",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400606,
+    "url": "https://hltv.org/matches/2400606/1win-vs-nemiga-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "1win",
+    "team2": "Nemiga",
+    "team1-id": 10621,
+    "team2-id": 7969,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400607,
+    "url": "https://hltv.org/matches/2400607/liquid-vs-mibr-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Liquid",
+    "team2": "MIBR",
+    "team1-id": 5973,
+    "team2-id": 9215,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400701,
+    "url": "https://hltv.org/matches/2400701/fnatic-vs-brute-rog-journey-winter-2026",
+    "date": "2026-11-29",
+    "event": "ROG JOURNEY Winter 2026",
+    "team1": "fnatic",
+    "team2": "BRUTE",
+    "team1-id": 4623,
+    "team2-id": 9139,
+    "team1score": 1,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400906,
+    "url": "https://hltv.org/matches/2400906/pcific-vs-revise-exort-fiesta-series-4",
+    "date": "2026-11-29",
+    "event": "Exort Fiesta Series 4",
+    "team1": "PCIFIC",
+    "team2": "Revise",
+    "team1-id": 13054,
+    "team2-id": 13971,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400817,
+    "url": "https://hltv.org/matches/2400817/megoshort-vs-lunacy-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "megoshort",
+    "team2": "Lunacy",
+    "team1-id": 11018,
+    "team2-id": 14124,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400672,
+    "url": "https://hltv.org/matches/2400672/forze-reload-vs-lir-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "FORZE Reload",
+    "team2": "Lir",
+    "team1-id": 12857,
+    "team2-id": 14151,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400879,
+    "url": "https://hltv.org/matches/2400879/prestige-vs-bojong-elisa-open-finland-season-14",
+    "date": "2026-11-29",
+    "event": "Elisa Open Finland Season 14",
+    "team1": "Prestige",
+    "team2": "BOJONG",
+    "team1-id": 13159,
+    "team2-id": 13795,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400899,
+    "url": "https://hltv.org/matches/2400899/ozempeek-vs-idkname-cis-esports-league-cyberclash-women-season-1",
+    "date": "2026-11-29",
+    "event": "CIS Esports League CyberClash Women Season 1",
+    "team1": "OzemPEEK",
+    "team2": "IDKName",
+    "team1-id": 14163,
+    "team2-id": 13119,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400905,
+    "url": "https://hltv.org/matches/2400905/quazar-vs-revise-exort-fiesta-series-4",
+    "date": "2026-11-29",
+    "event": "Exort Fiesta Series 4",
+    "team1": "QUAZAR",
+    "team2": "Revise",
+    "team1-id": 11312,
+    "team2-id": 13971,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400670,
+    "url": "https://hltv.org/matches/2400670/nordic-partners-vs-drama-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Nordic Partners",
+    "team2": "Drama",
+    "team1-id": 13937,
+    "team2-id": 13704,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400816,
+    "url": "https://hltv.org/matches/2400816/honvd-vs-azuolas-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Honvéd",
+    "team2": "Azuolas",
+    "team1-id": 11110,
+    "team2-id": 13991,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400878,
+    "url": "https://hltv.org/matches/2400878/bojong-vs-havu-elisa-open-finland-season-14",
+    "date": "2026-11-29",
+    "event": "Elisa Open Finland Season 14",
+    "team1": "BOJONG",
+    "team2": "HAVU",
+    "team1-id": 13795,
+    "team2-id": 7865,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400898,
+    "url": "https://hltv.org/matches/2400898/el-macaron-vs-desperategirls-cis-esports-league-cyberclash-women-season-1",
+    "date": "2026-11-29",
+    "event": "CIS Esports League CyberClash Women Season 1",
+    "team1": "El macaron",
+    "team2": "DesperateGirls",
+    "team1-id": 14164,
+    "team2-id": 13386,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400904,
+    "url": "https://hltv.org/matches/2400904/pcific-vs-ex-inox-exort-fiesta-series-4",
+    "date": "2026-11-29",
+    "event": "Exort Fiesta Series 4",
+    "team1": "PCIFIC",
+    "team2": "ex-INOX",
+    "team1-id": 13054,
+    "team2-id": 14116,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400671,
+    "url": "https://hltv.org/matches/2400671/butterfly-vs-baks-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Butterfly",
+    "team2": "BAKS",
+    "team1-id": 13908,
+    "team2-id": 11699,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400815,
+    "url": "https://hltv.org/matches/2400815/lfo-10-vs-drama-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "LFO 10",
+    "team2": "Drama",
+    "team1-id": 14084,
+    "team2-id": 13704,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400605,
+    "url": "https://hltv.org/matches/2400605/imperial-vs-parivision-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Imperial",
+    "team2": "PARIVISION",
+    "team1-id": 11655,
+    "team2-id": 12467,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400604,
+    "url": "https://hltv.org/matches/2400604/fut-vs-astralis-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "FUT",
+    "team2": "Astralis",
+    "team1-id": 13286,
+    "team2-id": 6665,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400814,
+    "url": "https://hltv.org/matches/2400814/noir-verse-vs-saw-youngsters-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Noir Verse",
+    "team2": "SAW Youngsters",
+    "team1-id": 13877,
+    "team2-id": 11248,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400602,
+    "url": "https://hltv.org/matches/2400602/g2-vs-1win-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "G2",
+    "team2": "1win",
+    "team1-id": 5995,
+    "team2-id": 10621,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400603,
+    "url": "https://hltv.org/matches/2400603/eternal-fire-vs-lynn-vision-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Eternal Fire",
+    "team2": "Lynn Vision",
+    "team1-id": 11251,
+    "team2-id": 8840,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400669,
+    "url": "https://hltv.org/matches/2400669/ex-ence-vs-maybe-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "ex-ENCE",
+    "team2": "MAYBE",
+    "team1-id": 13749,
+    "team2-id": 13945,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400601,
+    "url": "https://hltv.org/matches/2400601/the-mongolz-vs-flyquest-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "The MongolZ",
+    "team2": "FlyQuest",
+    "team1-id": 6248,
+    "team2-id": 12774,
+    "team1score": 13,
+    "team2score": 8
+  },
+  {
+    "match-id": 2400600,
+    "url": "https://hltv.org/matches/2400600/natus-vincere-vs-liquid-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Natus Vincere",
+    "team2": "Liquid",
+    "team1-id": 4608,
+    "team2-id": 5973,
+    "team1score": 13,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400598,
+    "url": "https://hltv.org/matches/2400598/100-thieves-vs-nemiga-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "100 Thieves",
+    "team2": "Nemiga",
+    "team1-id": 8474,
+    "team2-id": 7969,
+    "team1score": 11,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400599,
+    "url": "https://hltv.org/matches/2400599/ninjas-in-pyjamas-vs-mibr-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Ninjas in Pyjamas",
+    "team2": "MIBR",
+    "team1-id": 4411,
+    "team2-id": 9215,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2400668,
+    "url": "https://hltv.org/matches/2400668/aimclub-vs-spirit-academy-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "aimclub",
+    "team2": "Spirit Academy",
+    "team1-id": 6810,
+    "team2-id": 7900,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400813,
+    "url": "https://hltv.org/matches/2400813/maybe-vs-lunacy-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "MAYBE",
+    "team2": "Lunacy",
+    "team1-id": 13945,
+    "team2-id": 14124,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400877,
+    "url": "https://hltv.org/matches/2400877/prestige-vs-havu-elisa-open-finland-season-14",
+    "date": "2026-11-29",
+    "event": "Elisa Open Finland Season 14",
+    "team1": "Prestige",
+    "team2": "HAVU",
+    "team1-id": 13159,
+    "team2-id": 7865,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400903,
+    "url": "https://hltv.org/matches/2400903/revise-vs-forze-reload-exort-fiesta-series-4",
+    "date": "2026-11-29",
+    "event": "Exort Fiesta Series 4",
+    "team1": "Revise",
+    "team2": "FORZE Reload",
+    "team1-id": 13971,
+    "team2-id": 12857,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400897,
+    "url": "https://hltv.org/matches/2400897/idkname-vs-desperategirls-cis-esports-league-cyberclash-women-season-1",
+    "date": "2026-11-29",
+    "event": "CIS Esports League CyberClash Women Season 1",
+    "team1": "IDKName",
+    "team2": "DesperateGirls",
+    "team1-id": 13119,
+    "team2-id": 13386,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400902,
+    "url": "https://hltv.org/matches/2400902/genone-vs-pcific-exort-fiesta-series-4",
+    "date": "2026-11-29",
+    "event": "Exort Fiesta Series 4",
+    "team1": "GenOne",
+    "team2": "PCIFIC",
+    "team1-id": 11609,
+    "team2-id": 13054,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400812,
+    "url": "https://hltv.org/matches/2400812/mouz-nxt-vs-honvd-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "MOUZ NXT",
+    "team2": "Honvéd",
+    "team1-id": 11176,
+    "team2-id": 11110,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400667,
+    "url": "https://hltv.org/matches/2400667/hype-tech-vs-baks-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Hype Tech",
+    "team2": "BAKS",
+    "team1-id": 14147,
+    "team2-id": 11699,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400876,
+    "url": "https://hltv.org/matches/2400876/sinqu-vs-bojong-elisa-open-finland-season-14",
+    "date": "2026-11-29",
+    "event": "Elisa Open Finland Season 14",
+    "team1": "SINQU",
+    "team2": "BOJONG",
+    "team1-id": 13571,
+    "team2-id": 13795,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400896,
+    "url": "https://hltv.org/matches/2400896/ozempeek-vs-el-macaron-cis-esports-league-cyberclash-women-season-1",
+    "date": "2026-11-29",
+    "event": "CIS Esports League CyberClash Women Season 1",
+    "team1": "OzemPEEK",
+    "team2": "El macaron",
+    "team1-id": 14163,
+    "team2-id": 14164,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400901,
+    "url": "https://hltv.org/matches/2400901/rune-eaters-vs-ex-inox-exort-fiesta-series-4",
+    "date": "2026-11-29",
+    "event": "Exort Fiesta Series 4",
+    "team1": "Rune Eaters",
+    "team2": "ex-INOX",
+    "team1-id": 12194,
+    "team2-id": 14116,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400597,
+    "url": "https://hltv.org/matches/2400597/flyquest-vs-parivision-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "FlyQuest",
+    "team2": "PARIVISION",
+    "team1-id": 12774,
+    "team2-id": 12467,
+    "team1score": 16,
+    "team2score": 14
+  },
+  {
+    "match-id": 2400666,
+    "url": "https://hltv.org/matches/2400666/black-phoenix-vs-lunacy-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Black Phoenix",
+    "team2": "Lunacy",
+    "team1-id": 13924,
+    "team2-id": 14124,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400596,
+    "url": "https://hltv.org/matches/2400596/natus-vincere-vs-astralis-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Natus Vincere",
+    "team2": "Astralis",
+    "team1-id": 4608,
+    "team2-id": 6665,
+    "team1score": 11,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400595,
+    "url": "https://hltv.org/matches/2400595/mibr-vs-imperial-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "MIBR",
+    "team2": "Imperial",
+    "team1-id": 9215,
+    "team2-id": 11655,
+    "team1score": 16,
+    "team2score": 14
+  },
+  {
+    "match-id": 2400811,
+    "url": "https://hltv.org/matches/2400811/walczaki-vs-megoshort-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Walczaki",
+    "team2": "megoshort",
+    "team1-id": 13808,
+    "team2-id": 11018,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400594,
+    "url": "https://hltv.org/matches/2400594/fut-vs-100-thieves-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "FUT",
+    "team2": "100 Thieves",
+    "team1-id": 13286,
+    "team2-id": 8474,
+    "team1score": 13,
+    "team2score": 8
+  },
+  {
+    "match-id": 2400665,
+    "url": "https://hltv.org/matches/2400665/forze-reload-vs-leo-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "FORZE Reload",
+    "team2": "Leo",
+    "team1-id": 12857,
+    "team2-id": 11446,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400593,
+    "url": "https://hltv.org/matches/2400593/liquid-vs-eternal-fire-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Liquid",
+    "team2": "Eternal Fire",
+    "team1-id": 5973,
+    "team2-id": 11251,
+    "team1score": 19,
+    "team2score": 17
+  },
+  {
+    "match-id": 2400900,
+    "url": "https://hltv.org/matches/2400900/kamui-vs-quazar-exort-fiesta-series-4",
+    "date": "2026-11-29",
+    "event": "Exort Fiesta Series 4",
+    "team1": "KAMUI",
+    "team2": "QUAZAR",
+    "team1-id": 14024,
+    "team2-id": 11312,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400592,
+    "url": "https://hltv.org/matches/2400592/1win-vs-the-mongolz-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "1win",
+    "team2": "The MongolZ",
+    "team1-id": 10621,
+    "team2-id": 6248,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2400590,
+    "url": "https://hltv.org/matches/2400590/g2-vs-ninjas-in-pyjamas-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "G2",
+    "team2": "Ninjas in Pyjamas",
+    "team1-id": 5995,
+    "team2-id": 4411,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2400591,
+    "url": "https://hltv.org/matches/2400591/nemiga-vs-lynn-vision-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Nemiga",
+    "team2": "Lynn Vision",
+    "team1-id": 7969,
+    "team2-id": 8840,
+    "team1score": 13,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400810,
+    "url": "https://hltv.org/matches/2400810/masonic-vs-azuolas-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "MASONIC",
+    "team2": "Azuolas",
+    "team1-id": 10867,
+    "team2-id": 13991,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400589,
+    "url": "https://hltv.org/matches/2400589/mibr-vs-100-thieves-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "MIBR",
+    "team2": "100 Thieves",
+    "team1-id": 9215,
+    "team2-id": 8474,
+    "team1score": 11,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400588,
+    "url": "https://hltv.org/matches/2400588/natus-vincere-vs-parivision-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Natus Vincere",
+    "team2": "PARIVISION",
+    "team1-id": 4608,
+    "team2-id": 12467,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2400587,
+    "url": "https://hltv.org/matches/2400587/1win-vs-eternal-fire-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "1win",
+    "team2": "Eternal Fire",
+    "team1-id": 10621,
+    "team2-id": 11251,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2400586,
+    "url": "https://hltv.org/matches/2400586/g2-vs-liquid-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "G2",
+    "team2": "Liquid",
+    "team1-id": 5995,
+    "team2-id": 5973,
+    "team1score": 13,
+    "team2score": 8
+  },
+  {
+    "match-id": 2400584,
+    "url": "https://hltv.org/matches/2400584/astralis-vs-imperial-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Astralis",
+    "team2": "Imperial",
+    "team1-id": 6665,
+    "team2-id": 11655,
+    "team1score": 13,
+    "team2score": 9
+  },
+  {
+    "match-id": 2400585,
+    "url": "https://hltv.org/matches/2400585/nemiga-vs-ninjas-in-pyjamas-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "Nemiga",
+    "team2": "Ninjas in Pyjamas",
+    "team1-id": 7969,
+    "team2-id": 4411,
+    "team1score": 7,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400582,
+    "url": "https://hltv.org/matches/2400582/fut-vs-flyquest-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "FUT",
+    "team2": "FlyQuest",
+    "team1-id": 13286,
+    "team2-id": 12774,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2400583,
+    "url": "https://hltv.org/matches/2400583/the-mongolz-vs-lynn-vision-pgl-major-singapore-2026-stage-2",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 2",
+    "team1": "The MongolZ",
+    "team2": "Lynn Vision",
+    "team1-id": 6248,
+    "team2-id": 8840,
+    "team1score": 13,
+    "team2score": 9
+  },
+  {
+    "match-id": 2400891,
+    "url": "https://hltv.org/matches/2400891/zotix-vs-encelade-cct-2026-contenders-europe-series-11",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Contenders Europe Series 11",
+    "team1": "ZOTIX",
+    "team2": "ENCELADE",
+    "team1-id": 13797,
+    "team2-id": 14160,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400890,
+    "url": "https://hltv.org/matches/2400890/ex-cph-wolves-vs-encelade-cct-2026-contenders-europe-series-11",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Contenders Europe Series 11",
+    "team1": "ex-CPH Wolves",
+    "team2": "ENCELADE",
+    "team1-id": 7019,
+    "team2-id": 14160,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400809,
+    "url": "https://hltv.org/matches/2400809/lunacy-vs-megoshort-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Lunacy",
+    "team2": "megoshort",
+    "team1-id": 14124,
+    "team2-id": 11018,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400887,
+    "url": "https://hltv.org/matches/2400887/genone-vs-evermore-exort-fiesta-series-4",
+    "date": "2026-11-29",
+    "event": "Exort Fiesta Series 4",
+    "team1": "GenOne",
+    "team2": "Evermore",
+    "team1-id": 11609,
+    "team2-id": 14159,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400875,
+    "url": "https://hltv.org/matches/2400875/havu-vs-bojong-elisa-open-finland-season-14",
+    "date": "2026-11-29",
+    "event": "Elisa Open Finland Season 14",
+    "team1": "HAVU",
+    "team2": "BOJONG",
+    "team1-id": 7865,
+    "team2-id": 13795,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400664,
+    "url": "https://hltv.org/matches/2400664/butterfly-vs-maybe-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Butterfly",
+    "team2": "MAYBE",
+    "team1-id": 13908,
+    "team2-id": 13945,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400874,
+    "url": "https://hltv.org/matches/2400874/prestige-vs-sinqu-elisa-open-finland-season-14",
+    "date": "2026-11-29",
+    "event": "Elisa Open Finland Season 14",
+    "team1": "Prestige",
+    "team2": "SINQU",
+    "team1-id": 13159,
+    "team2-id": 13571,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400663,
+    "url": "https://hltv.org/matches/2400663/nordic-partners-vs-xmeta-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Nordic Partners",
+    "team2": "XMETA",
+    "team1-id": 13937,
+    "team2-id": 14103,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400885,
+    "url": "https://hltv.org/matches/2400885/rune-eaters-vs-lph-exort-fiesta-series-4",
+    "date": "2026-11-29",
+    "event": "Exort Fiesta Series 4",
+    "team1": "Rune Eaters",
+    "team2": "LPH",
+    "team1-id": 12194,
+    "team2-id": 13279,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400808,
+    "url": "https://hltv.org/matches/2400808/walczaki-vs-maybe-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Walczaki",
+    "team2": "MAYBE",
+    "team1-id": 13808,
+    "team2-id": 13945,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400886,
+    "url": "https://hltv.org/matches/2400886/9ine-vs-revise-exort-fiesta-series-4",
+    "date": "2026-11-29",
+    "event": "Exort Fiesta Series 4",
+    "team1": "9INE",
+    "team2": "Revise",
+    "team1-id": 10278,
+    "team2-id": 13971,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400581,
+    "url": "https://hltv.org/matches/2400581/m80-vs-100-thieves-pgl-major-singapore-2026-stage-1",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "M80",
+    "team2": "100 Thieves",
+    "team1-id": 12376,
+    "team2-id": 8474,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400807,
+    "url": "https://hltv.org/matches/2400807/azuolas-vs-honvd-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Azuolas",
+    "team2": "Honvéd",
+    "team1-id": 13991,
+    "team2-id": 11110,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400662,
+    "url": "https://hltv.org/matches/2400662/lir-vs-drama-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Lir",
+    "team2": "Drama",
+    "team1-id": 14151,
+    "team2-id": 13704,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400884,
+    "url": "https://hltv.org/matches/2400884/hype-tech-vs-pcific-exort-fiesta-series-4",
+    "date": "2026-11-29",
+    "event": "Exort Fiesta Series 4",
+    "team1": "Hype Tech",
+    "team2": "PCIFIC",
+    "team1-id": 14147,
+    "team2-id": 13054,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400806,
+    "url": "https://hltv.org/matches/2400806/mouz-nxt-vs-masonic-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "MOUZ NXT",
+    "team2": "MASONIC",
+    "team1-id": 11176,
+    "team2-id": 10867,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400580,
+    "url": "https://hltv.org/matches/2400580/imperial-vs-wildcard-pgl-major-singapore-2026-stage-1",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Imperial",
+    "team2": "Wildcard",
+    "team1-id": 11655,
+    "team2-id": 12257,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400579,
+    "url": "https://hltv.org/matches/2400579/lynn-vision-vs-heroic-pgl-major-singapore-2026-stage-1",
+    "date": "2026-11-29",
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Lynn Vision",
+    "team2": "HEROIC",
+    "team1-id": 8840,
+    "team2-id": 7175,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400889,
+    "url": "https://hltv.org/matches/2400889/encelade-vs-axe-cct-2026-contenders-europe-series-11",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Contenders Europe Series 11",
+    "team1": "ENCELADE",
+    "team2": "AXE",
+    "team1-id": 14160,
+    "team2-id": 14161,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400805,
+    "url": "https://hltv.org/matches/2400805/donstu-vs-lfo-10-cct-2026-europe-series-16-closed-qualifier",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "DONSTU",
+    "team2": "LFO 10",
+    "team1-id": 13714,
+    "team2-id": 14084,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400888,
+    "url": "https://hltv.org/matches/2400888/ex-cph-wolves-vs-zotix-cct-2026-contenders-europe-series-11",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Contenders Europe Series 11",
+    "team1": "ex-CPH Wolves",
+    "team2": "ZOTIX",
+    "team1-id": 7019,
+    "team2-id": 13797,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400661,
+    "url": "https://hltv.org/matches/2400661/ex-ence-vs-noir-verse-cct-2026-europe-series-15",
+    "date": "2026-11-29",
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "ex-ENCE",
+    "team2": "Noir Verse",
+    "team1-id": 13749,
+    "team2-id": 13877,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400660,
+    "url": "https://hltv.org/matches/2400660/lir-vs-spirit-academy-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Lir",
+    "team2": "Spirit Academy",
+    "team1-id": 14151,
+    "team2-id": 7900,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400883,
+    "url": "https://hltv.org/matches/2400883/aimclub-vs-kamui-exort-fiesta-series-4",
+    "date": null,
+    "event": "Exort Fiesta Series 4",
+    "team1": "aimclub",
+    "team2": "KAMUI",
+    "team1-id": 6810,
+    "team2-id": 14024,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400804,
+    "url": "https://hltv.org/matches/2400804/spirit-academy-vs-noir-verse-cct-2026-europe-series-16-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Spirit Academy",
+    "team2": "Noir Verse",
+    "team1-id": 7900,
+    "team2-id": 13877,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400659,
+    "url": "https://hltv.org/matches/2400659/baks-vs-nordic-partners-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "BAKS",
+    "team2": "Nordic Partners",
+    "team1-id": 11699,
+    "team2-id": 13937,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400882,
+    "url": "https://hltv.org/matches/2400882/forze-reload-vs-benched-gods-exort-fiesta-series-4",
+    "date": null,
+    "event": "Exort Fiesta Series 4",
+    "team1": "FORZE Reload",
+    "team2": "benched gods",
+    "team1-id": 12857,
+    "team2-id": 13599,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400578,
+    "url": "https://hltv.org/matches/2400578/wildcard-vs-chinggis-warriors-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Wildcard",
+    "team2": "Chinggis Warriors",
+    "team1-id": 12257,
+    "team2-id": 12646,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400658,
+    "url": "https://hltv.org/matches/2400658/hype-tech-vs-xmeta-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Hype Tech",
+    "team2": "XMETA",
+    "team1-id": 14147,
+    "team2-id": 14103,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400881,
+    "url": "https://hltv.org/matches/2400881/quazar-vs-infurity-exort-fiesta-series-4",
+    "date": null,
+    "event": "Exort Fiesta Series 4",
+    "team1": "QUAZAR",
+    "team2": "INFURITY",
+    "team1-id": 11312,
+    "team2-id": 8488,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400803,
+    "url": "https://hltv.org/matches/2400803/nordic-partners-vs-drama-cct-2026-europe-series-16-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Nordic Partners",
+    "team2": "Drama",
+    "team1-id": 13937,
+    "team2-id": 13704,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400577,
+    "url": "https://hltv.org/matches/2400577/imperial-vs-liquid-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Imperial",
+    "team2": "Liquid",
+    "team1-id": 11655,
+    "team2-id": 5973,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400657,
+    "url": "https://hltv.org/matches/2400657/forze-reload-vs-drama-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "FORZE Reload",
+    "team2": "Drama",
+    "team1-id": 12857,
+    "team2-id": 13704,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400576,
+    "url": "https://hltv.org/matches/2400576/100-thieves-vs-9z-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "100 Thieves",
+    "team2": "9z",
+    "team1-id": 8474,
+    "team2-id": 9996,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400802,
+    "url": "https://hltv.org/matches/2400802/quintessence-vs-saw-youngsters-cct-2026-europe-series-16-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Quintessence",
+    "team2": "SAW Youngsters",
+    "team1-id": 14020,
+    "team2-id": 11248,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400880,
+    "url": "https://hltv.org/matches/2400880/ex-inox-vs-illyrians-exort-fiesta-series-4",
+    "date": null,
+    "event": "Exort Fiesta Series 4",
+    "team1": "ex-INOX",
+    "team2": "Illyrians",
+    "team1-id": 14116,
+    "team2-id": 11719,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400575,
+    "url": "https://hltv.org/matches/2400575/lynn-vision-vs-parivision-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Lynn Vision",
+    "team2": "PARIVISION",
+    "team1-id": 8840,
+    "team2-id": 12467,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400574,
+    "url": "https://hltv.org/matches/2400574/heroic-vs-faze-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "HEROIC",
+    "team2": "FaZe",
+    "team1-id": 7175,
+    "team2-id": 6667,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400573,
+    "url": "https://hltv.org/matches/2400573/m80-vs-eternal-fire-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "M80",
+    "team2": "Eternal Fire",
+    "team1-id": 12376,
+    "team2-id": 11251,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400873,
+    "url": "https://hltv.org/matches/2400873/elusive-vs-villainous-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Elusive",
+    "team2": "Villainous",
+    "team1-id": 7256,
+    "team2-id": 11795,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400801,
+    "url": "https://hltv.org/matches/2400801/drama-vs-lfo-10-cct-2026-europe-series-16-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Drama",
+    "team2": "LFO 10",
+    "team1-id": 13704,
+    "team2-id": 14084,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400656,
+    "url": "https://hltv.org/matches/2400656/aimclub-vs-noir-verse-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "aimclub",
+    "team2": "Noir Verse",
+    "team1-id": 6810,
+    "team2-id": 13877,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400800,
+    "url": "https://hltv.org/matches/2400800/nordic-partners-vs-donstu-cct-2026-europe-series-16-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Nordic Partners",
+    "team2": "DONSTU",
+    "team1-id": 13937,
+    "team2-id": 13714,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400655,
+    "url": "https://hltv.org/matches/2400655/black-phoenix-vs-maybe-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Black Phoenix",
+    "team2": "MAYBE",
+    "team1-id": 13924,
+    "team2-id": 13945,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400799,
+    "url": "https://hltv.org/matches/2400799/saw-youngsters-vs-noir-verse-cct-2026-europe-series-16-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "SAW Youngsters",
+    "team2": "Noir Verse",
+    "team1-id": 11248,
+    "team2-id": 13877,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400654,
+    "url": "https://hltv.org/matches/2400654/butterfly-vs-lunacy-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Butterfly",
+    "team2": "Lunacy",
+    "team1-id": 13908,
+    "team2-id": 14124,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400572,
+    "url": "https://hltv.org/matches/2400572/bcgame-vs-chinggis-warriors-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "BC.Game",
+    "team2": "Chinggis Warriors",
+    "team1-id": 12878,
+    "team2-id": 12646,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400571,
+    "url": "https://hltv.org/matches/2400571/ninjas-in-pyjamas-vs-liquid-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Ninjas in Pyjamas",
+    "team2": "Liquid",
+    "team1-id": 4411,
+    "team2-id": 5973,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400798,
+    "url": "https://hltv.org/matches/2400798/spirit-academy-vs-quintessence-cct-2026-europe-series-16-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16 Closed Qualifier",
+    "team1": "Spirit Academy",
+    "team2": "Quintessence",
+    "team1-id": 7900,
+    "team2-id": 14020,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400569,
+    "url": "https://hltv.org/matches/2400569/imperial-vs-flyquest-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Imperial",
+    "team2": "FlyQuest",
+    "team1-id": 11655,
+    "team2-id": 12774,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400570,
+    "url": "https://hltv.org/matches/2400570/9z-vs-dendele-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "9z",
+    "team2": "DENDELE",
+    "team1-id": 9996,
+    "team2-id": 13926,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400653,
+    "url": "https://hltv.org/matches/2400653/ex-ence-vs-leo-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "ex-ENCE",
+    "team2": "Leo",
+    "team1-id": 13749,
+    "team2-id": 11446,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400567,
+    "url": "https://hltv.org/matches/2400567/parivision-vs-faze-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "PARIVISION",
+    "team2": "FaZe",
+    "team1-id": 12467,
+    "team2-id": 6667,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2400568,
+    "url": "https://hltv.org/matches/2400568/wildcard-vs-lynn-vision-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Wildcard",
+    "team2": "Lynn Vision",
+    "team1-id": 12257,
+    "team2-id": 8840,
+    "team1score": 8,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400565,
+    "url": "https://hltv.org/matches/2400565/heroic-vs-m80-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "HEROIC",
+    "team2": "M80",
+    "team1-id": 7175,
+    "team2-id": 12376,
+    "team1score": 10,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400566,
+    "url": "https://hltv.org/matches/2400566/eternal-fire-vs-100-thieves-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Eternal Fire",
+    "team2": "100 Thieves",
+    "team1-id": 11251,
+    "team2-id": 8474,
+    "team1score": 13,
+    "team2score": 6
+  },
+  {
+    "match-id": 2400871,
+    "url": "https://hltv.org/matches/2400871/detonate-vs-northforge-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "DETONATE",
+    "team2": "NorthForge",
+    "team1-id": 11336,
+    "team2-id": 14157,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400870,
+    "url": "https://hltv.org/matches/2400870/empire-vs-kodex-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "EMPIRE",
+    "team2": "KODEX",
+    "team1-id": 13729,
+    "team2-id": 13994,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400872,
+    "url": "https://hltv.org/matches/2400872/flyquest-red-vs-milk-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "FlyQuest RED",
+    "team2": "Milk",
+    "team1-id": 12301,
+    "team2-id": 14155,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400652,
+    "url": "https://hltv.org/matches/2400652/mouz-nxt-vs-noir-verse-cct-2026-europe-series-15-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15 Closed Qualifier",
+    "team1": "MOUZ NXT",
+    "team2": "Noir Verse",
+    "team1-id": 11176,
+    "team2-id": 13877,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400651,
+    "url": "https://hltv.org/matches/2400651/drama-vs-phantom-academy-cct-2026-europe-series-15-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15 Closed Qualifier",
+    "team1": "Drama",
+    "team2": "Phantom Academy",
+    "team1-id": 13704,
+    "team2-id": 13766,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400650,
+    "url": "https://hltv.org/matches/2400650/lfo-10-vs-lunacy-cct-2026-europe-series-15-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15 Closed Qualifier",
+    "team1": "LFO 10",
+    "team2": "Lunacy",
+    "team1-id": 14084,
+    "team2-id": 14124,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400564,
+    "url": "https://hltv.org/matches/2400564/faze-vs-bcgame-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "FaZe",
+    "team2": "BC.Game",
+    "team1-id": 6667,
+    "team2-id": 12878,
+    "team1score": 13,
+    "team2score": 3
+  },
+  {
+    "match-id": 2400563,
+    "url": "https://hltv.org/matches/2400563/liquid-vs-wildcard-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Liquid",
+    "team2": "Wildcard",
+    "team1-id": 5973,
+    "team2-id": 12257,
+    "team1score": 13,
+    "team2score": 8
+  },
+  {
+    "match-id": 2400561,
+    "url": "https://hltv.org/matches/2400561/parivision-vs-flyquest-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "PARIVISION",
+    "team2": "FlyQuest",
+    "team1-id": 12467,
+    "team2-id": 12774,
+    "team1score": 9,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400649,
+    "url": "https://hltv.org/matches/2400649/lilmix-vs-maybe-cct-2026-europe-series-15-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15 Closed Qualifier",
+    "team1": "Lilmix",
+    "team2": "MAYBE",
+    "team1-id": 9735,
+    "team2-id": 13945,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400562,
+    "url": "https://hltv.org/matches/2400562/eternal-fire-vs-dendele-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Eternal Fire",
+    "team2": "DENDELE",
+    "team1-id": 11251,
+    "team2-id": 13926,
+    "team1score": 13,
+    "team2score": 8
+  },
+  {
+    "match-id": 2400559,
+    "url": "https://hltv.org/matches/2400559/100-thieves-vs-imperial-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "100 Thieves",
+    "team2": "Imperial",
+    "team1-id": 8474,
+    "team2-id": 11655,
+    "team1score": 11,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400560,
+    "url": "https://hltv.org/matches/2400560/9z-vs-m80-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "9z",
+    "team2": "M80",
+    "team1-id": 9996,
+    "team2-id": 12376,
+    "team1score": 8,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400557,
+    "url": "https://hltv.org/matches/2400557/ninjas-in-pyjamas-vs-lynn-vision-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Ninjas in Pyjamas",
+    "team2": "Lynn Vision",
+    "team1-id": 4411,
+    "team2-id": 8840,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2400558,
+    "url": "https://hltv.org/matches/2400558/heroic-vs-chinggis-warriors-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "HEROIC",
+    "team2": "Chinggis Warriors",
+    "team1-id": 7175,
+    "team2-id": 12646,
+    "team1score": 13,
+    "team2score": 3
+  },
+  {
+    "match-id": 2400501,
+    "url": "https://hltv.org/matches/2400501/eternal-fire-vs-flyquest-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Eternal Fire",
+    "team2": "FlyQuest",
+    "team1-id": 11251,
+    "team2-id": 12774,
+    "team1score": 7,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400500,
+    "url": "https://hltv.org/matches/2400500/faze-vs-wildcard-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "FaZe",
+    "team2": "Wildcard",
+    "team1-id": 6667,
+    "team2-id": 12257,
+    "team1score": 9,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400499,
+    "url": "https://hltv.org/matches/2400499/parivision-vs-dendele-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "PARIVISION",
+    "team2": "DENDELE",
+    "team1-id": 12467,
+    "team2-id": 13926,
+    "team1score": 13,
+    "team2score": 3
+  },
+  {
+    "match-id": 2400498,
+    "url": "https://hltv.org/matches/2400498/liquid-vs-bcgame-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Liquid",
+    "team2": "BC.Game",
+    "team1-id": 5973,
+    "team2-id": 12878,
+    "team1score": 13,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400497,
+    "url": "https://hltv.org/matches/2400497/100-thieves-vs-chinggis-warriors-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "100 Thieves",
+    "team2": "Chinggis Warriors",
+    "team1-id": 8474,
+    "team2-id": 12646,
+    "team1score": 13,
+    "team2score": 6
+  },
+  {
+    "match-id": 2400496,
+    "url": "https://hltv.org/matches/2400496/ninjas-in-pyjamas-vs-m80-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "Ninjas in Pyjamas",
+    "team2": "M80",
+    "team1-id": 4411,
+    "team2-id": 12376,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2400495,
+    "url": "https://hltv.org/matches/2400495/9z-vs-lynn-vision-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "9z",
+    "team2": "Lynn Vision",
+    "team1-id": 9996,
+    "team2-id": 8840,
+    "team1score": 11,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400750,
+    "url": "https://hltv.org/matches/2400750/marsborne-vs-overtake-sector-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Marsborne",
+    "team2": "Overtake Sector",
+    "team1-id": 13124,
+    "team2-id": 13855,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400494,
+    "url": "https://hltv.org/matches/2400494/heroic-vs-imperial-pgl-major-singapore-2026-stage-1",
+    "date": null,
+    "event": "PGL Major Singapore 2026 Stage 1",
+    "team1": "HEROIC",
+    "team2": "Imperial",
+    "team1-id": 7175,
+    "team2-id": 11655,
+    "team1score": 6,
+    "team2score": 13
+  },
+  {
+    "match-id": 2400797,
+    "url": "https://hltv.org/matches/2400797/feistein-vs-elusive-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Feistein",
+    "team2": "Elusive",
+    "team1-id": 14134,
+    "team2-id": 7256,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400751,
+    "url": "https://hltv.org/matches/2400751/without-a-roof-vs-farmville-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Without a Roof",
+    "team2": "FarmVille",
+    "team1-id": 6914,
+    "team2-id": 13665,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400752,
+    "url": "https://hltv.org/matches/2400752/villainous-vs-wanted-goons-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Villainous",
+    "team2": "Wanted Goons",
+    "team1-id": 11795,
+    "team2-id": 12971,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400737,
+    "url": "https://hltv.org/matches/2400737/milk-vs-celestial-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Milk",
+    "team2": "Celestial",
+    "team1-id": 14155,
+    "team2-id": 13906,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400738,
+    "url": "https://hltv.org/matches/2400738/kodex-vs-ninefly-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "KODEX",
+    "team2": "NineFly",
+    "team1-id": 13994,
+    "team2-id": 13864,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400746,
+    "url": "https://hltv.org/matches/2400746/empire-vs-addice-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "EMPIRE",
+    "team2": "Addice",
+    "team1-id": 13729,
+    "team2-id": 10772,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400745,
+    "url": "https://hltv.org/matches/2400745/northforge-vs-nz-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "NorthForge",
+    "team2": "NZ",
+    "team1-id": 14157,
+    "team2-id": 14158,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400648,
+    "url": "https://hltv.org/matches/2400648/infurity-vs-lunacy-cct-2026-europe-series-15-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15 Closed Qualifier",
+    "team1": "INFURITY",
+    "team2": "Lunacy",
+    "team1-id": 8488,
+    "team2-id": 14124,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400374,
+    "url": "https://hltv.org/matches/2400374/betclic-vs-virtuspro-nodwin-clutch-series-14",
+    "date": null,
+    "event": "NODWIN Clutch Series 14",
+    "team1": "Betclic",
+    "team2": "Virtus.pro",
+    "team1-id": 12916,
+    "team2-id": 4555,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400647,
+    "url": "https://hltv.org/matches/2400647/illyrians-vs-phantom-academy-cct-2026-europe-series-15-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15 Closed Qualifier",
+    "team1": "Illyrians",
+    "team2": "Phantom Academy",
+    "team1-id": 11719,
+    "team2-id": 13766,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400646,
+    "url": "https://hltv.org/matches/2400646/maybe-vs-g2-ares-cct-2026-europe-series-15-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15 Closed Qualifier",
+    "team1": "MAYBE",
+    "team2": "G2 Ares",
+    "team1-id": 13945,
+    "team2-id": 12889,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400373,
+    "url": "https://hltv.org/matches/2400373/virtuspro-vs-iberian-soul-nodwin-clutch-series-14",
+    "date": null,
+    "event": "NODWIN Clutch Series 14",
+    "team1": "Virtus.pro",
+    "team2": "Iberian Soul",
+    "team1-id": 4555,
+    "team2-id": 13104,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400372,
+    "url": "https://hltv.org/matches/2400372/phantom-vs-betclic-nodwin-clutch-series-14",
+    "date": null,
+    "event": "NODWIN Clutch Series 14",
+    "team1": "Phantom",
+    "team2": "Betclic",
+    "team1-id": 13173,
+    "team2-id": 12916,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400645,
+    "url": "https://hltv.org/matches/2400645/kuusamo-vs-noir-verse-cct-2026-europe-series-15-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15 Closed Qualifier",
+    "team1": "KUUSAMO",
+    "team2": "Noir Verse",
+    "team1-id": 13745,
+    "team2-id": 13877,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400747,
+    "url": "https://hltv.org/matches/2400747/regain-vs-iowa-stormboar-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "regain",
+    "team2": "Iowa Stormboar",
+    "team1-id": 12554,
+    "team2-id": 13857,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400755,
+    "url": "https://hltv.org/matches/2400755/detonate-vs-nxg-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "DETONATE",
+    "team2": "NXG",
+    "team1-id": 11336,
+    "team2-id": 13862,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400754,
+    "url": "https://hltv.org/matches/2400754/alka-vs-rush-cct-2026-challengers-south-america-series-4",
+    "date": null,
+    "event": "CCT 2026 Challengers South America Series 4",
+    "team1": "ALKA",
+    "team2": "RUSH",
+    "team1-id": 13756,
+    "team2-id": 13907,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400748,
+    "url": "https://hltv.org/matches/2400748/flyquest-red-vs-axial-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "FlyQuest RED",
+    "team2": "Axial",
+    "team1-id": 12301,
+    "team2-id": 14003,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400753,
+    "url": "https://hltv.org/matches/2400753/meia-noite-vs-rush-cct-2026-challengers-south-america-series-4",
+    "date": null,
+    "event": "CCT 2026 Challengers South America Series 4",
+    "team1": "MEIA NOITE",
+    "team2": "RUSH",
+    "team1-id": 13938,
+    "team2-id": 13907,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400749,
+    "url": "https://hltv.org/matches/2400749/lag-vs-swole-patrol-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "LAG",
+    "team2": "Swole Patrol",
+    "team1-id": 11955,
+    "team2-id": 7726,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400644,
+    "url": "https://hltv.org/matches/2400644/lunacy-vs-mouz-nxt-cct-2026-europe-series-15-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15 Closed Qualifier",
+    "team1": "Lunacy",
+    "team2": "MOUZ NXT",
+    "team1-id": 14124,
+    "team2-id": 11176,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400549,
+    "url": "https://hltv.org/matches/2400549/rbls-vs-famalico-master-league-portugal-season-19",
+    "date": null,
+    "event": "Master League Portugal Season 19",
+    "team1": "RBLS",
+    "team2": "Famalicão",
+    "team1-id": 12642,
+    "team2-id": 13364,
+    "team1score": 2,
+    "team2score": 3
+  },
+  {
+    "match-id": 2400530,
+    "url": "https://hltv.org/matches/2400530/envy-vs-sinners-tipsport-rush-brno-2026",
+    "date": null,
+    "event": "Tipsport RUSH Brno 2026",
+    "team1": "Envy",
+    "team2": "SINNERS",
+    "team1-id": 5991,
+    "team2-id": 10577,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400280,
+    "url": "https://hltv.org/matches/2400280/butterfly-vs-black-phoenix-cct-2026-europe-series-14",
+    "date": null,
+    "event": "CCT 2026 Europe Series 14",
+    "team1": "Butterfly",
+    "team2": "Black Phoenix",
+    "team1-id": 13908,
+    "team2-id": 13924,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400371,
+    "url": "https://hltv.org/matches/2400371/black-phoenix-vs-iberian-soul-nodwin-clutch-series-14",
+    "date": null,
+    "event": "NODWIN Clutch Series 14",
+    "team1": "Black Phoenix",
+    "team2": "Iberian Soul",
+    "team1-id": 13924,
+    "team2-id": 13104,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400744,
+    "url": "https://hltv.org/matches/2400744/ic-prospect-vs-b8-academy-uesf-championship-of-ukraine-2026-stage-5-finals",
+    "date": null,
+    "event": "UESF Championship of Ukraine 2026 Stage 5 Finals",
+    "team1": "IC Prospect",
+    "team2": "B8 Academy",
+    "team1-id": 14152,
+    "team2-id": 13732,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400370,
+    "url": "https://hltv.org/matches/2400370/betclic-vs-nuclear-tigeres-nodwin-clutch-series-14",
+    "date": null,
+    "event": "NODWIN Clutch Series 14",
+    "team1": "Betclic",
+    "team2": "Nuclear TigeRES",
+    "team1-id": 12916,
+    "team2-id": 13027,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400279,
+    "url": "https://hltv.org/matches/2400279/forze-reload-vs-black-phoenix-cct-2026-europe-series-14",
+    "date": null,
+    "event": "CCT 2026 Europe Series 14",
+    "team1": "FORZE Reload",
+    "team2": "Black Phoenix",
+    "team1-id": 12857,
+    "team2-id": 13924,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400743,
+    "url": "https://hltv.org/matches/2400743/never-vs-b8-academy-uesf-championship-of-ukraine-2026-stage-5-finals",
+    "date": null,
+    "event": "UESF Championship of Ukraine 2026 Stage 5 Finals",
+    "team1": "NEVER",
+    "team2": "B8 Academy",
+    "team1-id": 14153,
+    "team2-id": 13732,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400643,
+    "url": "https://hltv.org/matches/2400643/phantom-academy-vs-lilmix-cct-2026-europe-series-15-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15 Closed Qualifier",
+    "team1": "Phantom Academy",
+    "team2": "Lilmix",
+    "team1-id": 13766,
+    "team2-id": 9735,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400544,
+    "url": "https://hltv.org/matches/2400544/monkeys-vs-unity-tipsport-mr-2026-finals",
+    "date": null,
+    "event": "Tipsport MČR 2026 Finals",
+    "team1": "Monkeys",
+    "team2": "UNiTY",
+    "team1-id": 14150,
+    "team2-id": 12267,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400369,
+    "url": "https://hltv.org/matches/2400369/virtuspro-vs-infinite-nodwin-clutch-series-14",
+    "date": null,
+    "event": "NODWIN Clutch Series 14",
+    "team1": "Virtus.pro",
+    "team2": "INFINITE",
+    "team1-id": 4555,
+    "team2-id": 10823,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400278,
+    "url": "https://hltv.org/matches/2400278/butterfly-vs-ex-rustec-cct-2026-europe-series-14",
+    "date": null,
+    "event": "CCT 2026 Europe Series 14",
+    "team1": "Butterfly",
+    "team2": "ex-RUSTEC",
+    "team1-id": 13908,
+    "team2-id": 13901,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400742,
+    "url": "https://hltv.org/matches/2400742/ic-prospect-vs-top-g-uesf-championship-of-ukraine-2026-stage-5-finals",
+    "date": null,
+    "event": "UESF Championship of Ukraine 2026 Stage 5 Finals",
+    "team1": "IC Prospect",
+    "team2": "TOP G",
+    "team1-id": 14152,
+    "team2-id": 14154,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400410,
+    "url": "https://hltv.org/matches/2400410/forze-reload-vs-wbt-european-pro-league-series-10",
+    "date": null,
+    "event": "European Pro League Series 10",
+    "team1": "FORZE Reload",
+    "team2": "WBT",
+    "team1-id": 12857,
+    "team2-id": 13683,
+    "team1score": 3,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400368,
+    "url": "https://hltv.org/matches/2400368/33-vs-phantom-nodwin-clutch-series-14",
+    "date": null,
+    "event": "NODWIN Clutch Series 14",
+    "team1": "33",
+    "team2": "Phantom",
+    "team1-id": 13297,
+    "team2-id": 13173,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400642,
+    "url": "https://hltv.org/matches/2400642/banda-chuya-vs-infurity-cct-2026-europe-series-15-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15 Closed Qualifier",
+    "team1": "Banda Chuya",
+    "team2": "INFURITY",
+    "team1-id": 13900,
+    "team2-id": 8488,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400641,
+    "url": "https://hltv.org/matches/2400641/azuolas-vs-illyrians-cct-2026-europe-series-15-closed-qualifier",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15 Closed Qualifier",
+    "team1": "Azuolas",
+    "team2": "Illyrians",
+    "team1-id": 13991,
+    "team2-id": 11719,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400736,
+    "url": "https://hltv.org/matches/2400736/overtake-sector-vs-detonate-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Overtake Sector",
+    "team2": "DETONATE",
+    "team1-id": 13855,
+    "team2-id": 11336,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400741,
+    "url": "https://hltv.org/matches/2400741/los-ninos-vs-rush-cct-2026-challengers-south-america-series-4",
+    "date": null,
+    "event": "CCT 2026 Challengers South America Series 4",
+    "team1": "LOS NINOS",
+    "team2": "RUSH",
+    "team1-id": 14092,
+    "team2-id": 13907,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400740,
+    "url": "https://hltv.org/matches/2400740/meia-noite-vs-alka-cct-2026-challengers-south-america-series-4",
+    "date": null,
+    "event": "CCT 2026 Challengers South America Series 4",
+    "team1": "MEIA NOITE",
+    "team2": "ALKA",
+    "team1-id": 13938,
+    "team2-id": 13756,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400529,
+    "url": "https://hltv.org/matches/2400529/bbl-vs-sinners-tipsport-rush-brno-2026",
+    "date": null,
+    "event": "Tipsport RUSH Brno 2026",
+    "team1": "BBL",
+    "team2": "SINNERS",
+    "team1-id": 13996,
+    "team2-id": 10577,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
     "match-id": 2400607,
     "url": "https://hltv.org/matches/2400607/liquid-vs-mibr-pgl-major-singapore-2026-stage-2",
     "date": null,
