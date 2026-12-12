@@ -1,5 +1,3199 @@
 [
   {
+    "match-id": 2400792,
+    "url": "https://hltv.org/matches/2400792/furia-vs-spirit-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "FURIA",
+    "team2": "Spirit",
+    "team1-id": 8297,
+    "team2-id": 7020,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "FURIA",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Spirit",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 3:8)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "FURIA",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spirit",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 3:9) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "FURIA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Spirit",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400791,
+    "url": "https://hltv.org/matches/2400791/vitality-vs-1win-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "Vitality",
+    "team2": "1win",
+    "team1-id": 9565,
+    "team2-id": 10621,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401073,
+    "url": "https://hltv.org/matches/2401073/almost-nuts-vs-hairy-scary-bandits-esea-advanced-season-59-north-america",
+    "date": null,
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": "Almost Nuts",
+    "team2": "Hairy Scary Bandits",
+    "team1-id": 14167,
+    "team2-id": 14176,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Almost Nuts",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hairy Scary Bandits",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 5:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Almost Nuts",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hairy Scary Bandits",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 5:5)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Almost Nuts",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hairy Scary Bandits",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401076,
+    "url": "https://hltv.org/matches/2401076/olympus-vs-new-legends-esea-advanced-season-59-north-america",
+    "date": null,
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": "Olympus",
+    "team2": "New Legends",
+    "team1-id": 13884,
+    "team2-id": 13990,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Olympus",
+          "score": "9",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "New Legends",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 6:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Olympus",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "New Legends",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Olympus",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "New Legends",
+          "score": "4",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:2)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401075,
+    "url": "https://hltv.org/matches/2401075/overtake-sector-vs-nutorious-esea-advanced-season-59-north-america",
+    "date": null,
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": "Overtake Sector",
+    "team2": "NuTorious",
+    "team1-id": 13855,
+    "team2-id": 12973,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Overtake Sector",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "NuTorious",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 10:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Overtake Sector",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "NuTorious",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Overtake Sector",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "NuTorious",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401074,
+    "url": "https://hltv.org/matches/2401074/lag-vs-villainous-esea-advanced-season-59-north-america",
+    "date": null,
+    "event": "ESEA Advanced Season 59 North America",
+    "team1": "LAG",
+    "team2": "Villainous",
+    "team1-id": 11955,
+    "team2-id": 11795,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "LAG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Villainous",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:3)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "LAG",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Villainous",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "LAG",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Villainous",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400862,
+    "url": "https://hltv.org/matches/2400862/metizport-vs-donstu-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Metizport",
+    "team2": "DONSTU",
+    "team1-id": 11641,
+    "team2-id": 13714,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Metizport",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Metizport",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:1)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Metizport",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "DONSTU",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400861,
+    "url": "https://hltv.org/matches/2400861/infinite-vs-hype-tech-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "INFINITE",
+    "team2": "Hype Tech",
+    "team1-id": 10823,
+    "team2-id": 14147,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "INFINITE",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:1)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "INFINITE",
+          "score": "19",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "15",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 7:5) (7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "INFINITE",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Hype Tech",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401277,
+    "url": "https://hltv.org/matches/2401277/b8-academy-vs-oldboys-pl-esea-advanced-season-59-europe",
+    "date": null,
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": "B8 Academy",
+    "team2": "OLDBOYS PL",
+    "team1-id": 13732,
+    "team2-id": 13524,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "B8 Academy",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "OLDBOYS PL",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 4:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "B8 Academy",
+          "score": "5",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "OLDBOYS PL",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 2:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "B8 Academy",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "OLDBOYS PL",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401276,
+    "url": "https://hltv.org/matches/2401276/fire-flux-vs-jumbo-esea-advanced-season-59-europe",
+    "date": null,
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": "Fire Flux",
+    "team2": "JUMBO",
+    "team1-id": 12960,
+    "team2-id": 13238,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "JUMBO",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 2:9)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "JUMBO",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 1:6)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Fire Flux",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "JUMBO",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400792,
+    "url": "https://hltv.org/matches/2400792/furia-vs-spirit-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "FURIA",
+    "team2": "Spirit",
+    "team1-id": 8297,
+    "team2-id": 7020,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400860,
+    "url": "https://hltv.org/matches/2400860/unity-vs-phantom-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "UNiTY",
+    "team2": "Phantom",
+    "team1-id": 12267,
+    "team2-id": 13173,
+    "team1score": 2,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "UNiTY",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Phantom",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "UNiTY",
+          "score": "15",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Phantom",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 6:6) (3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "UNiTY",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Phantom",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:4)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401091,
+    "url": "https://hltv.org/matches/2401091/noir-verse-vs-glitch-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Noir Verse",
+    "team2": "Glitch",
+    "team1-id": 13877,
+    "team2-id": 14077,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400791,
+    "url": "https://hltv.org/matches/2400791/vitality-vs-1win-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "Vitality",
+    "team2": "1win",
+    "team1-id": 9565,
+    "team2-id": 10621,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400859,
+    "url": "https://hltv.org/matches/2400859/nuclear-tigeres-vs-butterfly-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Nuclear TigeRES",
+    "team2": "Butterfly",
+    "team1-id": 13027,
+    "team2-id": 13908,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401013,
+    "url": "https://hltv.org/matches/2401013/lag-vs-voca-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "LAG",
+    "team2": "Voca",
+    "team1-id": 11955,
+    "team2-id": 13499,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400983,
+    "url": "https://hltv.org/matches/2400983/shinden-vs-dendele-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "ShindeN",
+    "team2": "DENDELE",
+    "team1-id": 12959,
+    "team2-id": 13926,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401160,
+    "url": "https://hltv.org/matches/2401160/marsborne-vs-detonate-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Marsborne",
+    "team2": "DETONATE",
+    "team1-id": 13124,
+    "team2-id": 11336,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401098,
+    "url": "https://hltv.org/matches/2401098/vexar-vs-donstu-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Vexar",
+    "team2": "DONSTU",
+    "team1-id": 13761,
+    "team2-id": 13714,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401092,
+    "url": "https://hltv.org/matches/2401092/walczaki-vs-fire-flux-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Walczaki",
+    "team2": "Fire Flux",
+    "team1-id": 13808,
+    "team2-id": 12960,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400858,
+    "url": "https://hltv.org/matches/2400858/betclic-vs-ex-astral-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Betclic",
+    "team2": "ex-ASTRAL",
+    "team1-id": 12916,
+    "team2-id": 14173,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400857,
+    "url": "https://hltv.org/matches/2400857/envy-vs-johnny-speeds-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Envy",
+    "team2": "Johnny Speeds",
+    "team1-id": 5991,
+    "team2-id": 12604,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401034,
+    "url": "https://hltv.org/matches/2401034/tyloo-vs-avengers-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "TYLOO",
+    "team2": "Avengers",
+    "team1-id": 4863,
+    "team2-id": 10087,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400790,
+    "url": "https://hltv.org/matches/2400790/fut-vs-natus-vincere-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "FUT",
+    "team2": "Natus Vincere",
+    "team1-id": 13286,
+    "team2-id": 4608,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400856,
+    "url": "https://hltv.org/matches/2400856/genone-vs-ex-rustec-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "GenOne",
+    "team2": "ex-RUSTEC",
+    "team1-id": 11609,
+    "team2-id": 13901,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400953,
+    "url": "https://hltv.org/matches/2400953/ground-zero-vs-abyssal-esl-challenger-league-season-52-oceania-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Oceania Cup 4",
+    "team1": "Ground Zero",
+    "team2": "Abyssal",
+    "team1-id": 8536,
+    "team2-id": 13686,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401089,
+    "url": "https://hltv.org/matches/2401089/drama-vs-vexar-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Drama",
+    "team2": "Vexar",
+    "team1-id": 13704,
+    "team2-id": 13761,
+    "team1score": 1,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400855,
+    "url": "https://hltv.org/matches/2400855/acend-vs-nt-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Acend",
+    "team2": "NT",
+    "team1-id": 13518,
+    "team2-id": 14007,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401090,
+    "url": "https://hltv.org/matches/2401090/leo-vs-donstu-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Leo",
+    "team2": "DONSTU",
+    "team1-id": 11446,
+    "team2-id": 13714,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400789,
+    "url": "https://hltv.org/matches/2400789/g2-vs-ninjas-in-pyjamas-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "G2",
+    "team2": "Ninjas in Pyjamas",
+    "team1-id": 5995,
+    "team2-id": 4411,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401012,
+    "url": "https://hltv.org/matches/2401012/voca-vs-marsborne-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Voca",
+    "team2": "Marsborne",
+    "team1-id": 13499,
+    "team2-id": 13124,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400982,
+    "url": "https://hltv.org/matches/2400982/dendele-vs-pain-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "DENDELE",
+    "team2": "paiN",
+    "team1-id": 13926,
+    "team2-id": 4773,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401143,
+    "url": "https://hltv.org/matches/2401143/wbt-academy-vs-33-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "WBT Academy",
+    "team2": "33",
+    "team1-id": 13999,
+    "team2-id": 13297,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400854,
+    "url": "https://hltv.org/matches/2400854/butterfly-vs-leo-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Butterfly",
+    "team2": "Leo",
+    "team1-id": 13908,
+    "team2-id": 11446,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401144,
+    "url": "https://hltv.org/matches/2401144/nemesis-vs-magic-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Nemesis",
+    "team2": "magic",
+    "team1-id": 8634,
+    "team2-id": 13592,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401069,
+    "url": "https://hltv.org/matches/2401069/oldboys-pl-vs-al-ahli-esea-advanced-season-59-europe",
+    "date": null,
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": "OLDBOYS PL",
+    "team2": "Al Ahli",
+    "team1-id": 13524,
+    "team2-id": 14059,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400853,
+    "url": "https://hltv.org/matches/2400853/johnny-speeds-vs-spectre-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Johnny Speeds",
+    "team2": "Spectre",
+    "team1-id": 12604,
+    "team2-id": 12562,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401142,
+    "url": "https://hltv.org/matches/2401142/magic-vs-33-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "magic",
+    "team2": "33",
+    "team1-id": 13592,
+    "team2-id": 13297,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401033,
+    "url": "https://hltv.org/matches/2401033/avengers-vs-wxm-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "Avengers",
+    "team2": "WXM",
+    "team1-id": 10087,
+    "team2-id": 14011,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401141,
+    "url": "https://hltv.org/matches/2401141/wbt-academy-vs-nemesis-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "WBT Academy",
+    "team2": "Nemesis",
+    "team1-id": 13999,
+    "team2-id": 8634,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400852,
+    "url": "https://hltv.org/matches/2400852/ex-astral-vs-basement-boys-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "ex-ASTRAL",
+    "team2": "BASEMENT BOYS",
+    "team1-id": 14173,
+    "team2-id": 13181,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401087,
+    "url": "https://hltv.org/matches/2401087/spectre-vs-tulpar-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Spectre",
+    "team2": "TulpaR",
+    "team1-id": 12562,
+    "team2-id": 8610,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400952,
+    "url": "https://hltv.org/matches/2400952/abyssal-vs-rooster-esl-challenger-league-season-52-oceania-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Oceania Cup 4",
+    "team1": "Abyssal",
+    "team2": "Rooster",
+    "team1-id": 13686,
+    "team2-id": 9881,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401088,
+    "url": "https://hltv.org/matches/2401088/azuolas-vs-lunacy-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Azuolas",
+    "team2": "Lunacy",
+    "team1-id": 13991,
+    "team2-id": 14124,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401010,
+    "url": "https://hltv.org/matches/2401010/voca-vs-lag-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Voca",
+    "team2": "LAG",
+    "team1-id": 13499,
+    "team2-id": 11955,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401011,
+    "url": "https://hltv.org/matches/2401011/overtake-sector-vs-marsborne-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Overtake Sector",
+    "team2": "Marsborne",
+    "team1-id": 13855,
+    "team2-id": 13124,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400980,
+    "url": "https://hltv.org/matches/2400980/shinden-vs-pain-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "ShindeN",
+    "team2": "paiN",
+    "team1-id": 12959,
+    "team2-id": 4773,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400981,
+    "url": "https://hltv.org/matches/2400981/barca-vs-dendele-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "BARCA",
+    "team2": "DENDELE",
+    "team1-id": 14107,
+    "team2-id": 13926,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401070,
+    "url": "https://hltv.org/matches/2401070/oldboys-fr-vs-b8-academy-esea-advanced-season-59-europe",
+    "date": null,
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": "OldBoys FR",
+    "team2": "B8 Academy",
+    "team1-id": 13710,
+    "team2-id": 13732,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400851,
+    "url": "https://hltv.org/matches/2400851/butterfly-vs-donstu-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Butterfly",
+    "team2": "DONSTU",
+    "team1-id": 13908,
+    "team2-id": 13714,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401140,
+    "url": "https://hltv.org/matches/2401140/koi-vs-33-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "KOI",
+    "team2": "33",
+    "team1-id": 12591,
+    "team2-id": 13297,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401137,
+    "url": "https://hltv.org/matches/2401137/virtuspro-vs-wbt-academy-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Virtus.pro",
+    "team2": "WBT Academy",
+    "team1-id": 4555,
+    "team2-id": 13999,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401138,
+    "url": "https://hltv.org/matches/2401138/betclic-vs-nemesis-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Betclic",
+    "team2": "Nemesis",
+    "team1-id": 12916,
+    "team2-id": 8634,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401139,
+    "url": "https://hltv.org/matches/2401139/magic-vs-infinite-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "magic",
+    "team2": "INFINITE",
+    "team1-id": 13592,
+    "team2-id": 10823,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401133,
+    "url": "https://hltv.org/matches/2401133/infinite-vs-acend-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "INFINITE",
+    "team2": "Acend",
+    "team1-id": 10823,
+    "team2-id": 13518,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401134,
+    "url": "https://hltv.org/matches/2401134/nemesis-vs-inner-circle-academy-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Nemesis",
+    "team2": "Inner Circle Academy",
+    "team1-id": 8634,
+    "team2-id": 13681,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400850,
+    "url": "https://hltv.org/matches/2400850/hype-tech-vs-spectre-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Hype Tech",
+    "team2": "Spectre",
+    "team1-id": 14147,
+    "team2-id": 12562,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401032,
+    "url": "https://hltv.org/matches/2401032/wxm-vs-kaleido-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "WXM",
+    "team2": "Kaleido",
+    "team1-id": 14011,
+    "team2-id": 13331,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401135,
+    "url": "https://hltv.org/matches/2401135/lazer-cats-vs-wbt-academy-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Lazer Cats",
+    "team2": "WBT Academy",
+    "team1-id": 12087,
+    "team2-id": 13999,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401031,
+    "url": "https://hltv.org/matches/2401031/tyloo-vs-avengers-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "TYLOO",
+    "team2": "Avengers",
+    "team1-id": 4863,
+    "team2-id": 10087,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401136,
+    "url": "https://hltv.org/matches/2401136/private-vs-33-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "PRIVATE",
+    "team2": "33",
+    "team1-id": 14030,
+    "team2-id": 13297,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401086,
+    "url": "https://hltv.org/matches/2401086/navi-junior-vs-prestige-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "NAVI Junior",
+    "team2": "Prestige",
+    "team1-id": 10371,
+    "team2-id": 13159,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401158,
+    "url": "https://hltv.org/matches/2401158/tulpar-vs-vpfuture-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "TulpaR",
+    "team2": "VP.Future",
+    "team1-id": 8610,
+    "team2-id": 14099,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400849,
+    "url": "https://hltv.org/matches/2400849/nt-vs-leo-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "NT",
+    "team2": "Leo",
+    "team1-id": 14007,
+    "team2-id": 11446,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401157,
+    "url": "https://hltv.org/matches/2401157/orda-vs-omega-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "Orda",
+    "team2": "Omega",
+    "team1-id": 9598,
+    "team2-id": 11459,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400951,
+    "url": "https://hltv.org/matches/2400951/rooster-vs-markandlarry-esl-challenger-league-season-52-oceania-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Oceania Cup 4",
+    "team1": "Rooster",
+    "team2": "MARKandLARRY",
+    "team1-id": 9881,
+    "team2-id": 9942,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401085,
+    "url": "https://hltv.org/matches/2401085/g2-ares-vs-spirit-academy-green-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "G2 Ares",
+    "team2": "Spirit Academy Green",
+    "team1-id": 12889,
+    "team2-id": 14001,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400950,
+    "url": "https://hltv.org/matches/2400950/abyssal-vs-ground-zero-esl-challenger-league-season-52-oceania-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Oceania Cup 4",
+    "team1": "Abyssal",
+    "team2": "Ground Zero",
+    "team1-id": 13686,
+    "team2-id": 8536,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401155,
+    "url": "https://hltv.org/matches/2401155/omega-vs-vpfuture-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "Omega",
+    "team2": "VP.Future",
+    "team1-id": 11459,
+    "team2-id": 14099,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401156,
+    "url": "https://hltv.org/matches/2401156/tulpar-vs-orda-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "TulpaR",
+    "team2": "Orda",
+    "team1-id": 8610,
+    "team2-id": 9598,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401159,
+    "url": "https://hltv.org/matches/2401159/swole-patrol-vs-detonate-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Swole Patrol",
+    "team2": "DETONATE",
+    "team1-id": 7726,
+    "team2-id": 11336,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401009,
+    "url": "https://hltv.org/matches/2401009/marsborne-vs-without-a-roof-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Marsborne",
+    "team2": "Without a Roof",
+    "team1-id": 13124,
+    "team2-id": 6914,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401008,
+    "url": "https://hltv.org/matches/2401008/regain-vs-overtake-sector-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "regain",
+    "team2": "Overtake Sector",
+    "team1-id": 12554,
+    "team2-id": 13855,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400978,
+    "url": "https://hltv.org/matches/2400978/alka-vs-dendele-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "ALKA",
+    "team2": "DENDELE",
+    "team1-id": 13756,
+    "team2-id": 13926,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400979,
+    "url": "https://hltv.org/matches/2400979/turma-do-pagode-vs-barca-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "Turma do Pagode",
+    "team2": "BARCA",
+    "team1-id": 9686,
+    "team2-id": 14107,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401130,
+    "url": "https://hltv.org/matches/2401130/alliance-vs-wbt-academy-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Alliance",
+    "team2": "WBT Academy",
+    "team1-id": 12474,
+    "team2-id": 13999,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400848,
+    "url": "https://hltv.org/matches/2400848/forze-reload-vs-basement-boys-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "FORZE Reload",
+    "team2": "BASEMENT BOYS",
+    "team1-id": 12857,
+    "team2-id": 13181,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401127,
+    "url": "https://hltv.org/matches/2401127/inner-circle-academy-vs-koi-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Inner Circle Academy",
+    "team2": "KOI",
+    "team1-id": 13681,
+    "team2-id": 12591,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401132,
+    "url": "https://hltv.org/matches/2401132/33-vs-nt-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "33",
+    "team2": "NT",
+    "team1-id": 13297,
+    "team2-id": 14007,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401129,
+    "url": "https://hltv.org/matches/2401129/lazer-cats-vs-magic-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Lazer Cats",
+    "team2": "magic",
+    "team1-id": 12087,
+    "team2-id": 13592,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401128,
+    "url": "https://hltv.org/matches/2401128/nemesis-vs-quazar-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Nemesis",
+    "team2": "QUAZAR",
+    "team1-id": 8634,
+    "team2-id": 11312,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401131,
+    "url": "https://hltv.org/matches/2401131/private-vs-betclic-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "PRIVATE",
+    "team2": "Betclic",
+    "team1-id": 14030,
+    "team2-id": 12916,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401125,
+    "url": "https://hltv.org/matches/2401125/virtuspro-vs-infinite-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Virtus.pro",
+    "team2": "INFINITE",
+    "team1-id": 4555,
+    "team2-id": 10823,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401126,
+    "url": "https://hltv.org/matches/2401126/johnny-speeds-vs-acend-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Johnny Speeds",
+    "team2": "Acend",
+    "team1-id": 12604,
+    "team2-id": 13518,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400700,
+    "url": "https://hltv.org/matches/2400700/nuclear-tigeres-vs-unity-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Nuclear TigeRES",
+    "team2": "UNiTY",
+    "team1-id": 13027,
+    "team2-id": 12267,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401071,
+    "url": "https://hltv.org/matches/2401071/jumbo-vs-vitality-academy-esea-advanced-season-59-europe",
+    "date": null,
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": "JUMBO",
+    "team2": "Vitality Academy",
+    "team1-id": 13238,
+    "team2-id": 13815,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400847,
+    "url": "https://hltv.org/matches/2400847/ex-astral-vs-baks-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "ex-ASTRAL",
+    "team2": "BAKS",
+    "team1-id": 14173,
+    "team2-id": 11699,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401120,
+    "url": "https://hltv.org/matches/2401120/quazar-vs-koi-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "QUAZAR",
+    "team2": "KOI",
+    "team1-id": 11312,
+    "team2-id": 12591,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401118,
+    "url": "https://hltv.org/matches/2401118/acend-vs-infinite-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Acend",
+    "team2": "INFINITE",
+    "team1-id": 13518,
+    "team2-id": 10823,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401121,
+    "url": "https://hltv.org/matches/2401121/magic-vs-wbt-academy-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "magic",
+    "team2": "WBT Academy",
+    "team1-id": 13592,
+    "team2-id": 13999,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401029,
+    "url": "https://hltv.org/matches/2401029/kaleido-vs-nexvoid-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "Kaleido",
+    "team2": "NEXVOID",
+    "team1-id": 13331,
+    "team2-id": 13667,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401119,
+    "url": "https://hltv.org/matches/2401119/nemesis-vs-inner-circle-academy-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Nemesis",
+    "team2": "Inner Circle Academy",
+    "team1-id": 8634,
+    "team2-id": 13681,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401123,
+    "url": "https://hltv.org/matches/2401123/private-vs-33-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "PRIVATE",
+    "team2": "33",
+    "team1-id": 14030,
+    "team2-id": 13297,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401117,
+    "url": "https://hltv.org/matches/2401117/virtuspro-vs-johnny-speeds-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Virtus.pro",
+    "team2": "Johnny Speeds",
+    "team1-id": 4555,
+    "team2-id": 12604,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401122,
+    "url": "https://hltv.org/matches/2401122/lazer-cats-vs-alliance-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "Lazer Cats",
+    "team2": "Alliance",
+    "team1-id": 12087,
+    "team2-id": 12474,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401124,
+    "url": "https://hltv.org/matches/2401124/nt-vs-betclic-esl-challenger-league-season-52-europe-cup-14",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 14",
+    "team1": "NT",
+    "team2": "Betclic",
+    "team1-id": 14007,
+    "team2-id": 12916,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401030,
+    "url": "https://hltv.org/matches/2401030/morningstar-vs-wxm-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "Morningstar",
+    "team2": "WXM",
+    "team1-id": 13602,
+    "team2-id": 14011,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400699,
+    "url": "https://hltv.org/matches/2400699/unity-vs-wbt-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "UNiTY",
+    "team2": "WBT",
+    "team1-id": 12267,
+    "team2-id": 13683,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401154,
+    "url": "https://hltv.org/matches/2401154/vpfuture-vs-penguins-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "VP.Future",
+    "team2": "Penguins",
+    "team1-id": 14099,
+    "team2-id": 8705,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401153,
+    "url": "https://hltv.org/matches/2401153/orda-vs-arcred-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "Orda",
+    "team2": "ARCRED",
+    "team1-id": 9598,
+    "team2-id": 10459,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400846,
+    "url": "https://hltv.org/matches/2400846/johnny-speeds-vs-lunacy-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Johnny Speeds",
+    "team2": "Lunacy",
+    "team1-id": 12604,
+    "team2-id": 14124,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401084,
+    "url": "https://hltv.org/matches/2401084/fire-flux-vs-glitch-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Fire Flux",
+    "team2": "Glitch",
+    "team1-id": 12960,
+    "team2-id": 14077,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400949,
+    "url": "https://hltv.org/matches/2400949/markandlarry-vs-zylic-esl-challenger-league-season-52-oceania-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Oceania Cup 4",
+    "team1": "MARKandLARRY",
+    "team2": "Zylic",
+    "team1-id": 9942,
+    "team2-id": 14168,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400698,
+    "url": "https://hltv.org/matches/2400698/nuclear-tigeres-vs-xmeta-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Nuclear TigeRES",
+    "team2": "XMETA",
+    "team1-id": 13027,
+    "team2-id": 14103,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401149,
+    "url": "https://hltv.org/matches/2401149/arcred-vs-omega-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "ARCRED",
+    "team2": "Omega",
+    "team1-id": 10459,
+    "team2-id": 11459,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401150,
+    "url": "https://hltv.org/matches/2401150/orda-vs-cybera-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "Orda",
+    "team2": "CyberA",
+    "team1-id": 9598,
+    "team2-id": 14179,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Orda",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "CyberA",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Orda",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "CyberA",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Orda",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "CyberA",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401151,
+    "url": "https://hltv.org/matches/2401151/penguins-vs-tulpar-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "Penguins",
+    "team2": "TulpaR",
+    "team1-id": 8705,
+    "team2-id": 8610,
+    "team1score": 1,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "Penguins",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "TulpaR",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(4:8; 9:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Penguins",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TulpaR",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 2:6)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Penguins",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TulpaR",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 3:5)",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2400948,
+    "url": "https://hltv.org/matches/2400948/rooster-vs-kzg-esl-challenger-league-season-52-oceania-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Oceania Cup 4",
+    "team1": "Rooster",
+    "team2": "KZG",
+    "team1-id": 9881,
+    "team2-id": 12152,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Rooster",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "KZG",
+          "score": "3",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Rooster",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "KZG",
+          "score": "1",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:0)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Rooster",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "KZG",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401145,
+    "url": "https://hltv.org/matches/2401145/omega-vs-cybera-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "Omega",
+    "team2": "CyberA",
+    "team1-id": 11459,
+    "team2-id": 14179,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Omega",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "CyberA",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Omega",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "CyberA",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:2)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Omega",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "CyberA",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401083,
+    "url": "https://hltv.org/matches/2401083/walczaki-vs-noir-verse-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Walczaki",
+    "team2": "Noir Verse",
+    "team1-id": 13808,
+    "team2-id": 13877,
+    "team1score": 0,
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Default",
+        "team1": {
+          "name": "Walczaki",
+          "score": "0",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Noir Verse",
+          "score": "1",
+          "status": "won"
+        },
+        "half_scores": "",
+        "status": "played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401146,
+    "url": "https://hltv.org/matches/2401146/arcred-vs-orda-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "ARCRED",
+    "team2": "Orda",
+    "team1-id": 10459,
+    "team2-id": 9598,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "ARCRED",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Orda",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:7)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "ARCRED",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Orda",
+          "score": "13",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 9:3) (4:1)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "ARCRED",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Orda",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401152,
+    "url": "https://hltv.org/matches/2401152/revenge-vs-vpfuture-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "Revenge",
+    "team2": "VP.Future",
+    "team1-id": 8820,
+    "team2-id": 14099,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401147,
+    "url": "https://hltv.org/matches/2401147/tulpar-vs-vpfuture-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "TulpaR",
+    "team2": "VP.Future",
+    "team1-id": 8610,
+    "team2-id": 14099,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401148,
+    "url": "https://hltv.org/matches/2401148/revenge-vs-penguins-bro-cyber-league-season-3",
+    "date": null,
+    "event": "BRO Cyber League Season 3",
+    "team1": "Revenge",
+    "team2": "Penguins",
+    "team1-id": 8820,
+    "team2-id": 8705,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401005,
+    "url": "https://hltv.org/matches/2401005/lag-vs-without-a-roof-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "LAG",
+    "team2": "Without a Roof",
+    "team1-id": 11955,
+    "team2-id": 6914,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401004,
+    "url": "https://hltv.org/matches/2401004/voca-vs-overtake-sector-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Voca",
+    "team2": "Overtake Sector",
+    "team1-id": 13499,
+    "team2-id": 13855,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401007,
+    "url": "https://hltv.org/matches/2401007/marsborne-vs-detonate-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Marsborne",
+    "team2": "DETONATE",
+    "team1-id": 13124,
+    "team2-id": 11336,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401006,
+    "url": "https://hltv.org/matches/2401006/iowa-stormboar-vs-regain-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Iowa Stormboar",
+    "team2": "regain",
+    "team1-id": 13857,
+    "team2-id": 12554,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401079,
+    "url": "https://hltv.org/matches/2401079/marsborne-vs-regain-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Marsborne",
+    "team2": "regain",
+    "team1-id": 13124,
+    "team2-id": 12554,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400977,
+    "url": "https://hltv.org/matches/2400977/procyon-vs-barca-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "Procyon",
+    "team2": "BARCA",
+    "team1-id": 10997,
+    "team2-id": 14107,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400975,
+    "url": "https://hltv.org/matches/2400975/pain-vs-turma-do-pagode-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "paiN",
+    "team2": "Turma do Pagode",
+    "team1-id": 4773,
+    "team2-id": 9686,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400974,
+    "url": "https://hltv.org/matches/2400974/dendele-vs-shinden-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "DENDELE",
+    "team2": "ShindeN",
+    "team1-id": 13926,
+    "team2-id": 12959,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400976,
+    "url": "https://hltv.org/matches/2400976/axorfy-vs-alka-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "AXORFY",
+    "team2": "ALKA",
+    "team1-id": 14129,
+    "team2-id": 13756,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400697,
+    "url": "https://hltv.org/matches/2400697/infinite-vs-unity-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "INFINITE",
+    "team2": "UNiTY",
+    "team1-id": 10823,
+    "team2-id": 12267,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400845,
+    "url": "https://hltv.org/matches/2400845/butterfly-vs-ex-rustec-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Butterfly",
+    "team2": "ex-RUSTEC",
+    "team1-id": 13908,
+    "team2-id": 13901,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400696,
+    "url": "https://hltv.org/matches/2400696/nuclear-tigeres-vs-33-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Nuclear TigeRES",
+    "team2": "33",
+    "team1-id": 13027,
+    "team2-id": 13297,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401072,
+    "url": "https://hltv.org/matches/2401072/fire-flux-vs-spirit-academy-green-esea-advanced-season-59-europe",
+    "date": null,
+    "event": "ESEA Advanced Season 59 Europe",
+    "team1": "Fire Flux",
+    "team2": "Spirit Academy Green",
+    "team1-id": 12960,
+    "team2-id": 14001,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400844,
+    "url": "https://hltv.org/matches/2400844/phantom-vs-hype-tech-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Phantom",
+    "team2": "Hype Tech",
+    "team1-id": 13173,
+    "team2-id": 14147,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401028,
+    "url": "https://hltv.org/matches/2401028/wxm-vs-blight-blue-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "WXM",
+    "team2": "bLight blue",
+    "team1-id": 14011,
+    "team2-id": 14048,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400695,
+    "url": "https://hltv.org/matches/2400695/wbt-vs-luntiki-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "WBT",
+    "team2": "LUNTIKI",
+    "team1-id": 13683,
+    "team2-id": 14142,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401027,
+    "url": "https://hltv.org/matches/2401027/nexvoid-vs-ex-alter-ego-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "NEXVOID",
+    "team2": "ex-Alter Ego",
+    "team1-id": 13667,
+    "team2-id": 14175,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401026,
+    "url": "https://hltv.org/matches/2401026/avengers-vs-morningstar-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "Avengers",
+    "team2": "Morningstar",
+    "team1-id": 10087,
+    "team2-id": 13602,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401025,
+    "url": "https://hltv.org/matches/2401025/tyloo-vs-kaleido-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "TYLOO",
+    "team2": "Kaleido",
+    "team1-id": 4863,
+    "team2-id": 13331,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400788,
+    "url": "https://hltv.org/matches/2400788/mouz-vs-spirit-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "MOUZ",
+    "team2": "Spirit",
+    "team1-id": 4494,
+    "team2-id": 7020,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401082,
+    "url": "https://hltv.org/matches/2401082/vexar-vs-donstu-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Vexar",
+    "team2": "DONSTU",
+    "team1-id": 13761,
+    "team2-id": 13714,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400843,
+    "url": "https://hltv.org/matches/2400843/johnny-speeds-vs-leo-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "Johnny Speeds",
+    "team2": "Leo",
+    "team1-id": 12604,
+    "team2-id": 11446,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400947,
+    "url": "https://hltv.org/matches/2400947/5dads-vs-zylic-esl-challenger-league-season-52-oceania-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Oceania Cup 4",
+    "team1": "5dads",
+    "team2": "Zylic",
+    "team1-id": 14004,
+    "team2-id": 14168,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400945,
+    "url": "https://hltv.org/matches/2400945/rooster-vs-ground-zero-esl-challenger-league-season-52-oceania-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Oceania Cup 4",
+    "team1": "Rooster",
+    "team2": "Ground Zero",
+    "team1-id": 9881,
+    "team2-id": 8536,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400946,
+    "url": "https://hltv.org/matches/2400946/staqued-vs-kzg-esl-challenger-league-season-52-oceania-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Oceania Cup 4",
+    "team1": "Staqued",
+    "team2": "KZG",
+    "team1-id": 13997,
+    "team2-id": 12152,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400944,
+    "url": "https://hltv.org/matches/2400944/abyssal-vs-markandlarry-esl-challenger-league-season-52-oceania-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Oceania Cup 4",
+    "team1": "Abyssal",
+    "team2": "MARKandLARRY",
+    "team1-id": 13686,
+    "team2-id": 9942,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400694,
+    "url": "https://hltv.org/matches/2400694/xmeta-vs-genone-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "XMETA",
+    "team2": "GenOne",
+    "team1-id": 14103,
+    "team2-id": 11609,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400787,
+    "url": "https://hltv.org/matches/2400787/natus-vincere-vs-aurora-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "Natus Vincere",
+    "team2": "Aurora",
+    "team1-id": 4608,
+    "team2-id": 11861,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401081,
+    "url": "https://hltv.org/matches/2401081/leo-vs-drama-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Leo",
+    "team2": "Drama",
+    "team1-id": 11446,
+    "team2-id": 13704,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400842,
+    "url": "https://hltv.org/matches/2400842/nt-vs-lunacy-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "NT",
+    "team2": "Lunacy",
+    "team1-id": 14007,
+    "team2-id": 14124,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400786,
+    "url": "https://hltv.org/matches/2400786/ninjas-in-pyjamas-vs-legacy-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "Ninjas in Pyjamas",
+    "team2": "Legacy",
+    "team1-id": 4411,
+    "team2-id": 5704,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401001,
+    "url": "https://hltv.org/matches/2401001/regain-vs-villainous-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "regain",
+    "team2": "Villainous",
+    "team1-id": 12554,
+    "team2-id": 11795,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401003,
+    "url": "https://hltv.org/matches/2401003/detonate-vs-empire-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "DETONATE",
+    "team2": "EMPIRE",
+    "team1-id": 11336,
+    "team2-id": 13729,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401000,
+    "url": "https://hltv.org/matches/2401000/iowa-stormboar-vs-desi-boyz-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Iowa Stormboar",
+    "team2": "Desi Boyz",
+    "team1-id": 13857,
+    "team2-id": 13728,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401080,
+    "url": "https://hltv.org/matches/2401080/swole-patrol-vs-elusive-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Swole Patrol",
+    "team2": "Elusive",
+    "team1-id": 7726,
+    "team2-id": 7256,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401002,
+    "url": "https://hltv.org/matches/2401002/kodex-vs-marsborne-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "KODEX",
+    "team2": "Marsborne",
+    "team1-id": 13994,
+    "team2-id": 13124,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401115,
+    "url": "https://hltv.org/matches/2401115/without-a-roof-vs-detonate-crossfire-season-7",
+    "date": null,
+    "event": "CROSSFIRE Season 7",
+    "team1": "Without a Roof",
+    "team2": "DETONATE",
+    "team1-id": 6914,
+    "team2-id": 11336,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400972,
+    "url": "https://hltv.org/matches/2400972/isurus-vs-barca-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "Isurus",
+    "team2": "BARCA",
+    "team1-id": 7653,
+    "team2-id": 14107,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400970,
+    "url": "https://hltv.org/matches/2400970/axorfy-vs-bestia-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "AXORFY",
+    "team2": "BESTIA",
+    "team1-id": 14129,
+    "team2-id": 12144,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400971,
+    "url": "https://hltv.org/matches/2400971/alka-vs-galorys-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "ALKA",
+    "team2": "Galorys",
+    "team1-id": 13756,
+    "team2-id": 12677,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400973,
+    "url": "https://hltv.org/matches/2400973/low-cortisol-vs-procyon-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "Low Cortisol",
+    "team2": "Procyon",
+    "team1-id": 14051,
+    "team2-id": 10997,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400841,
+    "url": "https://hltv.org/matches/2400841/forze-reload-vs-donstu-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "FORZE Reload",
+    "team2": "DONSTU",
+    "team1-id": 12857,
+    "team2-id": 13714,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400930,
+    "url": "https://hltv.org/matches/2400930/lfo-10-vs-kappa-bar-svenska-elitserien-fall-2026-finals",
+    "date": null,
+    "event": "Svenska Elitserien Fall 2026 Finals",
+    "team1": "LFO 10",
+    "team2": "Kappa Bar",
+    "team1-id": 14084,
+    "team2-id": 11321,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400727,
+    "url": "https://hltv.org/matches/2400727/big-vs-saw-rog-journey-winter-2026",
+    "date": null,
+    "event": "ROG JOURNEY Winter 2026",
+    "team1": "BIG",
+    "team2": "SAW",
+    "team1-id": 7532,
+    "team2-id": 10567,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400693,
+    "url": "https://hltv.org/matches/2400693/infinite-vs-noir-verse-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "INFINITE",
+    "team2": "Noir Verse",
+    "team1-id": 10823,
+    "team2-id": 13877,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401061,
+    "url": "https://hltv.org/matches/2401061/private-vs-johnny-speeds-esl-challenger-league-season-52-europe-cup-13",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 13",
+    "team1": "PRIVATE",
+    "team2": "Johnny Speeds",
+    "team1-id": 14030,
+    "team2-id": 12604,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401062,
+    "url": "https://hltv.org/matches/2401062/magic-vs-inner-circle-academy-esl-challenger-league-season-52-europe-cup-13",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 13",
+    "team1": "magic",
+    "team2": "Inner Circle Academy",
+    "team1-id": 13592,
+    "team2-id": 13681,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400929,
+    "url": "https://hltv.org/matches/2400929/xept-vs-kappa-bar-svenska-elitserien-fall-2026-finals",
+    "date": null,
+    "event": "Svenska Elitserien Fall 2026 Finals",
+    "team1": "XEPT",
+    "team2": "Kappa Bar",
+    "team1-id": 14076,
+    "team2-id": 11321,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400692,
+    "url": "https://hltv.org/matches/2400692/nuclear-tigeres-vs-maybe-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "Nuclear TigeRES",
+    "team2": "MAYBE",
+    "team1-id": 13027,
+    "team2-id": 13945,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401116,
+    "url": "https://hltv.org/matches/2401116/spirit-hu-vs-honvd-digital-warriors-autumn-cup-2026",
+    "date": null,
+    "event": "Digital Warriors Autumn Cup 2026",
+    "team1": "Spirit HU",
+    "team2": "Honvéd",
+    "team1-id": 12822,
+    "team2-id": 11110,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400840,
+    "url": "https://hltv.org/matches/2400840/basement-boys-vs-spectre-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "BASEMENT BOYS",
+    "team2": "Spectre",
+    "team1-id": 13181,
+    "team2-id": 12562,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401023,
+    "url": "https://hltv.org/matches/2401023/wxm-vs-the-huns-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "WXM",
+    "team2": "The Huns",
+    "team1-id": 14011,
+    "team2-id": 12510,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401060,
+    "url": "https://hltv.org/matches/2401060/inner-circle-academy-vs-johnny-speeds-esl-challenger-league-season-52-europe-cup-13",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 13",
+    "team1": "Inner Circle Academy",
+    "team2": "Johnny Speeds",
+    "team1-id": 13681,
+    "team2-id": 12604,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401059,
+    "url": "https://hltv.org/matches/2401059/private-vs-magic-esl-challenger-league-season-52-europe-cup-13",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Cup 13",
+    "team1": "PRIVATE",
+    "team2": "magic",
+    "team1-id": 14030,
+    "team2-id": 13592,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401024,
+    "url": "https://hltv.org/matches/2401024/nas-vs-blight-blue-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "Nas",
+    "team2": "bLight blue",
+    "team1-id": 13826,
+    "team2-id": 14048,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400927,
+    "url": "https://hltv.org/matches/2400927/lfo-10-vs-kappa-bar-svenska-elitserien-fall-2026-finals",
+    "date": null,
+    "event": "Svenska Elitserien Fall 2026 Finals",
+    "team1": "LFO 10",
+    "team2": "Kappa Bar",
+    "team1-id": 14084,
+    "team2-id": 11321,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400691,
+    "url": "https://hltv.org/matches/2400691/luntiki-vs-forze-reload-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "LUNTIKI",
+    "team2": "FORZE Reload",
+    "team1-id": 14142,
+    "team2-id": 12857,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400726,
+    "url": "https://hltv.org/matches/2400726/saw-vs-b8-rog-journey-winter-2026",
+    "date": null,
+    "event": "ROG JOURNEY Winter 2026",
+    "team1": "SAW",
+    "team2": "B8",
+    "team1-id": 10567,
+    "team2-id": 11241,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401022,
+    "url": "https://hltv.org/matches/2401022/ex-alter-ego-vs-taichanggu1-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "ex-Alter Ego",
+    "team2": "TaiChangGu1",
+    "team1-id": 14175,
+    "team2-id": 14170,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400928,
+    "url": "https://hltv.org/matches/2400928/coinstep-vs-xept-svenska-elitserien-fall-2026-finals",
+    "date": null,
+    "event": "Svenska Elitserien Fall 2026 Finals",
+    "team1": "Coinstep",
+    "team2": "XEPT",
+    "team1-id": 14136,
+    "team2-id": 14076,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400785,
+    "url": "https://hltv.org/matches/2400785/aurora-vs-falcons-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "Aurora",
+    "team2": "Falcons",
+    "team1-id": 11861,
+    "team2-id": 11283,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401021,
+    "url": "https://hltv.org/matches/2401021/the-grit-vs-nexvoid-esl-challenger-league-season-52-asia-pacific-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Cup 4",
+    "team1": "THE GRIT",
+    "team2": "NEXVOID",
+    "team1-id": 14169,
+    "team2-id": 13667,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400784,
+    "url": "https://hltv.org/matches/2400784/g2-vs-spirit-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "G2",
+    "team2": "Spirit",
+    "team1-id": 5995,
+    "team2-id": 7020,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400839,
+    "url": "https://hltv.org/matches/2400839/ex-astral-vs-maybe-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "ex-ASTRAL",
+    "team2": "MAYBE",
+    "team1-id": 14173,
+    "team2-id": 13945,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401078,
+    "url": "https://hltv.org/matches/2401078/lunacy-vs-tulpar-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Lunacy",
+    "team2": "TulpaR",
+    "team1-id": 14124,
+    "team2-id": 8610,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400725,
+    "url": "https://hltv.org/matches/2400725/fnatic-vs-big-rog-journey-winter-2026",
+    "date": null,
+    "event": "ROG JOURNEY Winter 2026",
+    "team1": "fnatic",
+    "team2": "BIG",
+    "team1-id": 4623,
+    "team2-id": 7532,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400943,
+    "url": "https://hltv.org/matches/2400943/animus-victoria-vs-kzg-esl-challenger-league-season-52-oceania-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Oceania Cup 4",
+    "team1": "Animus Victoria",
+    "team2": "KZG",
+    "team1-id": 13316,
+    "team2-id": 12152,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400925,
+    "url": "https://hltv.org/matches/2400925/lilmix-vs-coinstep-svenska-elitserien-fall-2026-finals",
+    "date": null,
+    "event": "Svenska Elitserien Fall 2026 Finals",
+    "team1": "Lilmix",
+    "team2": "Coinstep",
+    "team1-id": 9735,
+    "team2-id": 14136,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400690,
+    "url": "https://hltv.org/matches/2400690/genone-vs-leo-cct-2026-europe-series-15",
+    "date": null,
+    "event": "CCT 2026 Europe Series 15",
+    "team1": "GenOne",
+    "team2": "Leo",
+    "team1-id": 11609,
+    "team2-id": 11446,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400838,
+    "url": "https://hltv.org/matches/2400838/baks-vs-mouz-nxt-cct-2026-europe-series-16",
+    "date": null,
+    "event": "CCT 2026 Europe Series 16",
+    "team1": "BAKS",
+    "team2": "MOUZ NXT",
+    "team1-id": 11699,
+    "team2-id": 11176,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400782,
+    "url": "https://hltv.org/matches/2400782/1win-vs-mouz-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "1win",
+    "team2": "MOUZ",
+    "team1-id": 10621,
+    "team2-id": 4494,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400926,
+    "url": "https://hltv.org/matches/2400926/xept-vs-minkens-finest-svenska-elitserien-fall-2026-finals",
+    "date": null,
+    "event": "Svenska Elitserien Fall 2026 Finals",
+    "team1": "XEPT",
+    "team2": "Minkens finest",
+    "team1-id": 14076,
+    "team2-id": 13525,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400783,
+    "url": "https://hltv.org/matches/2400783/natus-vincere-vs-betboom-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "Natus Vincere",
+    "team2": "BETBOOM",
+    "team1-id": 4608,
+    "team2-id": 12394,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401077,
+    "url": "https://hltv.org/matches/2401077/spectre-vs-azuolas-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Spectre",
+    "team2": "Azuolas",
+    "team1-id": 12562,
+    "team2-id": 13991,
+    "team1score": 1,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400781,
+    "url": "https://hltv.org/matches/2400781/nemiga-vs-legacy-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "Nemiga",
+    "team2": "Legacy",
+    "team1-id": 7969,
+    "team2-id": 5704,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400780,
+    "url": "https://hltv.org/matches/2400780/ninjas-in-pyjamas-vs-vitality-pgl-major-singapore-2026",
+    "date": null,
+    "event": "PGL Major Singapore 2026",
+    "team1": "Ninjas in Pyjamas",
+    "team2": "Vitality",
+    "team1-id": 4411,
+    "team2-id": 9565,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400993,
+    "url": "https://hltv.org/matches/2400993/overtake-sector-vs-marsborne-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Overtake Sector",
+    "team2": "Marsborne",
+    "team1-id": 13855,
+    "team2-id": 13124,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400997,
+    "url": "https://hltv.org/matches/2400997/villainous-vs-farmville-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Villainous",
+    "team2": "FarmVille",
+    "team1-id": 11795,
+    "team2-id": 13665,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400999,
+    "url": "https://hltv.org/matches/2400999/empire-vs-club-333-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "EMPIRE",
+    "team2": "Club 333",
+    "team1-id": 13729,
+    "team2-id": 13574,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400995,
+    "url": "https://hltv.org/matches/2400995/desi-boyz-vs-without-a-roof-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Desi Boyz",
+    "team2": "Without a Roof",
+    "team1-id": 13728,
+    "team2-id": 6914,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400994,
+    "url": "https://hltv.org/matches/2400994/regain-vs-lag-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "regain",
+    "team2": "LAG",
+    "team1-id": 12554,
+    "team2-id": 11955,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400992,
+    "url": "https://hltv.org/matches/2400992/voca-vs-detonate-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Voca",
+    "team2": "DETONATE",
+    "team1-id": 13499,
+    "team2-id": 11336,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400998,
+    "url": "https://hltv.org/matches/2400998/kodex-vs-nutorious-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "KODEX",
+    "team2": "NuTorious",
+    "team1-id": 13994,
+    "team2-id": 12973,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2400996,
+    "url": "https://hltv.org/matches/2400996/wanted-goons-vs-iowa-stormboar-esl-challenger-league-season-52-north-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Cup 4",
+    "team1": "Wanted Goons",
+    "team2": "Iowa Stormboar",
+    "team1-id": 12971,
+    "team2-id": 13857,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400964,
+    "url": "https://hltv.org/matches/2400964/galorys-vs-pain-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "Galorys",
+    "team2": "paiN",
+    "team1-id": 12677,
+    "team2-id": 4773,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400965,
+    "url": "https://hltv.org/matches/2400965/turma-do-pagode-vs-bestia-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "Turma do Pagode",
+    "team2": "BESTIA",
+    "team1-id": 9686,
+    "team2-id": 12144,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2400967,
+    "url": "https://hltv.org/matches/2400967/borracheiros-vs-alka-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "BORRACHEIROS",
+    "team2": "ALKA",
+    "team1-id": 13902,
+    "team2-id": 13756,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2400962,
+    "url": "https://hltv.org/matches/2400962/dendele-vs-procyon-esl-challenger-league-season-52-south-america-cup-4",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Cup 4",
+    "team1": "DENDELE",
+    "team2": "Procyon",
+    "team1-id": 13926,
+    "team2-id": 10997,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
     "match-id": 2400791,
     "url": "https://hltv.org/matches/2400791/vitality-vs-1win-pgl-major-singapore-2026",
     "date": null,
