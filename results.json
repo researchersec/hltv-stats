@@ -1,5 +1,2655 @@
 [
   {
+    "match-id": 2401379,
+    "url": "https://hltv.org/matches/2401379/tyloo-vs-bcgame-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "TYLOO",
+    "team2": "BC.Game",
+    "team1-id": 4863,
+    "team2-id": 12878,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "TYLOO",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BC.Game",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 0:3)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "TYLOO",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BC.Game",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 4:5)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "TYLOO",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "BC.Game",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401109,
+    "url": "https://hltv.org/matches/2401109/phantom-vs-glitch-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Phantom",
+    "team2": "Glitch",
+    "team1-id": 13173,
+    "team2-id": 14077,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Phantom",
+          "score": "1",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 0:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "Phantom",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 2:6)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Phantom",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Glitch",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401378,
+    "url": "https://hltv.org/matches/2401378/bcgame-vs-flyquest-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "BC.Game",
+    "team2": "FlyQuest",
+    "team1-id": 12878,
+    "team2-id": 12774,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "BC.Game",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "FlyQuest",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "BC.Game",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "FlyQuest",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:5)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "BC.Game",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "FlyQuest",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401348,
+    "url": "https://hltv.org/matches/2401348/kazakhstan-vs-lithuania-iesf-world-championship-2026",
+    "date": null,
+    "event": "IESF World Championship 2026",
+    "team1": "Kazakhstan",
+    "team2": "Lithuania",
+    "team1-id": 5115,
+    "team2-id": 5112,
+    "team1score": 0,
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Kazakhstan",
+          "score": "6",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lithuania",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(2:10; 4:3)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Kazakhstan",
+          "score": "2",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lithuania",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 1:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Kazakhstan",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Lithuania",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401377,
+    "url": "https://hltv.org/matches/2401377/tyloo-vs-100ra-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "TYLOO",
+    "team2": "100RA",
+    "team1-id": 4863,
+    "team2-id": 13718,
+    "team1score": 2,
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "100RA",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:5)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "100RA",
+          "score": "9",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:3)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "TYLOO",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "100RA",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
+  },
+  {
+    "match-id": 2401347,
+    "url": "https://hltv.org/matches/2401347/mongolia-vs-romania-iesf-world-championship-2026",
+    "date": null,
+    "event": "IESF World Championship 2026",
+    "team1": "Mongolia",
+    "team2": "Romania",
+    "team1-id": 7050,
+    "team2-id": 5105,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401402,
+    "url": "https://hltv.org/matches/2401402/farmville-vs-kairo-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "FarmVille",
+    "team2": "Kairo",
+    "team1-id": 13665,
+    "team2-id": 14190,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401401,
+    "url": "https://hltv.org/matches/2401401/marsborne-vs-feet67-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "Marsborne",
+    "team2": "feet67",
+    "team1-id": 13124,
+    "team2-id": 14133,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401382,
+    "url": "https://hltv.org/matches/2401382/9z-vs-shinden-punto-gamers-cup-2026",
+    "date": null,
+    "event": "Punto Gamers Cup 2026",
+    "team1": "9z",
+    "team2": "ShindeN",
+    "team1-id": 9996,
+    "team2-id": 12959,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401258,
+    "url": "https://hltv.org/matches/2401258/havu-vs-infurity-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "HAVU",
+    "team2": "INFURITY",
+    "team1-id": 7865,
+    "team2-id": 8488,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401298,
+    "url": "https://hltv.org/matches/2401298/johnny-speeds-vs-alliance-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Johnny Speeds",
+    "team2": "Alliance",
+    "team1-id": 12604,
+    "team2-id": 12474,
+    "team1score": 1,
+    "team2score": 3
+  },
+  {
+    "match-id": 2401380,
+    "url": "https://hltv.org/matches/2401380/shinden-vs-papagaio-punto-gamers-cup-2026",
+    "date": null,
+    "event": "Punto Gamers Cup 2026",
+    "team1": "ShindeN",
+    "team2": "PAPAGAIO",
+    "team1-id": 12959,
+    "team2-id": 14184,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401202,
+    "url": "https://hltv.org/matches/2401202/b8-vs-wbt-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "B8",
+    "team2": "WBT",
+    "team1-id": 11241,
+    "team2-id": 13683,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401404,
+    "url": "https://hltv.org/matches/2401404/korvax-vs-gringos-winamax-spanish-circuit-season-4",
+    "date": null,
+    "event": "Winamax Spanish Circuit Season 4",
+    "team1": "Korvax",
+    "team2": "GRINGOS",
+    "team1-id": 14191,
+    "team2-id": 13630,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401395,
+    "url": "https://hltv.org/matches/2401395/ttg-vs-trafficpills-esea-season-59-europe-finals",
+    "date": null,
+    "event": "ESEA Season 59 Europe Finals",
+    "team1": "TTG",
+    "team2": "TrafficPills",
+    "team1-id": 14119,
+    "team2-id": 13981,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401394,
+    "url": "https://hltv.org/matches/2401394/falcons-force-vs-vpprodigy-esea-season-59-europe-finals",
+    "date": null,
+    "event": "ESEA Season 59 Europe Finals",
+    "team1": "Falcons Force",
+    "team2": "VP.Prodigy",
+    "team1-id": 13321,
+    "team2-id": 10864,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401257,
+    "url": "https://hltv.org/matches/2401257/spectre-vs-infurity-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "Spectre",
+    "team2": "INFURITY",
+    "team1-id": 12562,
+    "team2-id": 8488,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401381,
+    "url": "https://hltv.org/matches/2401381/9z-vs-falconeta-punto-gamers-cup-2026",
+    "date": null,
+    "event": "Punto Gamers Cup 2026",
+    "team1": "9z",
+    "team2": "FALCONETA",
+    "team1-id": 9996,
+    "team2-id": 14185,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401243,
+    "url": "https://hltv.org/matches/2401243/saw-vs-big-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "SAW",
+    "team2": "BIG Academy",
+    "team1-id": 10567,
+    "team2-id": 10254,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401201,
+    "url": "https://hltv.org/matches/2401201/heroic-vs-inner-circle-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HEROIC",
+    "team2": "Inner Circle",
+    "team1-id": 7175,
+    "team2-id": 13117,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401405,
+    "url": "https://hltv.org/matches/2401405/team-get-right-vs-team-friberg-showmatch-cs",
+    "date": null,
+    "event": "Showmatch CS",
+    "team1": "Team GeT_RiGhT",
+    "team2": "Team friberg",
+    "team1-id": 11407,
+    "team2-id": null,
+    "team1score": 14,
+    "team2score": 16
+  },
+  {
+    "match-id": 2401256,
+    "url": "https://hltv.org/matches/2401256/havu-vs-masonic-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "HAVU",
+    "team2": "MASONIC",
+    "team1-id": 7865,
+    "team2-id": 10867,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401199,
+    "url": "https://hltv.org/matches/2401199/b8-vs-hotu-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "B8",
+    "team2": "HOTU",
+    "team1-id": 11241,
+    "team2-id": 11581,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401356,
+    "url": "https://hltv.org/matches/2401356/brazil-fe-vs-poland-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "Brazil fe",
+    "team2": "Poland fe",
+    "team1-id": 12441,
+    "team2-id": 2933,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401242,
+    "url": "https://hltv.org/matches/2401242/wbt-academy-vs-big-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "WBT Academy",
+    "team2": "BIG Academy",
+    "team1-id": 13999,
+    "team2-id": 10254,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401376,
+    "url": "https://hltv.org/matches/2401376/100ra-vs-lynn-vision-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "100RA",
+    "team2": "Lynn Vision",
+    "team1-id": 13718,
+    "team2-id": 8840,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401297,
+    "url": "https://hltv.org/matches/2401297/kappa-bar-vs-eyeballers-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Kappa Bar",
+    "team2": "EYEBALLERS",
+    "team1-id": 11321,
+    "team2-id": 11737,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401108,
+    "url": "https://hltv.org/matches/2401108/forze-reload-vs-fire-flux-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "FORZE Reload",
+    "team2": "Fire Flux",
+    "team1-id": 12857,
+    "team2-id": 12960,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401200,
+    "url": "https://hltv.org/matches/2401200/state-vs-wbt-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "STATE",
+    "team2": "WBT",
+    "team1-id": 13623,
+    "team2-id": 13683,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401107,
+    "url": "https://hltv.org/matches/2401107/genone-vs-nt-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "GenOne",
+    "team2": "NT",
+    "team1-id": 11609,
+    "team2-id": 14007,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401355,
+    "url": "https://hltv.org/matches/2401355/usa-fe-vs-netherlands-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "USA fe",
+    "team2": "Netherlands fe",
+    "team1-id": 12440,
+    "team2-id": 2937,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401374,
+    "url": "https://hltv.org/matches/2401374/lynn-vision-vs-6yubojlbl-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Lynn Vision",
+    "team2": "6yuBoJlbl",
+    "team1-id": 8840,
+    "team2-id": 14079,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401346,
+    "url": "https://hltv.org/matches/2401346/romania-vs-lithuania-iesf-world-championship-2026",
+    "date": null,
+    "event": "IESF World Championship 2026",
+    "team1": "Romania",
+    "team2": "Lithuania",
+    "team1-id": 5105,
+    "team2-id": 5112,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401372,
+    "url": "https://hltv.org/matches/2401372/100ra-vs-bcgame-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "100RA",
+    "team2": "BC.Game",
+    "team1-id": 13718,
+    "team2-id": 12878,
+    "team1score": 2,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401370,
+    "url": "https://hltv.org/matches/2401370/bcgame-vs-6yubojlbl-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "BC.Game",
+    "team2": "6yuBoJlbl",
+    "team1-id": 12878,
+    "team2-id": 14079,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2401337,
+    "url": "https://hltv.org/matches/2401337/voca-vs-lag-esl-challenger-league-season-52-north-america-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Finals",
+    "team1": "Voca",
+    "team2": "LAG",
+    "team1-id": 13499,
+    "team2-id": 11955,
+    "team1score": 3,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401369,
+    "url": "https://hltv.org/matches/2401369/lynn-vision-vs-100ra-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Lynn Vision",
+    "team2": "100RA",
+    "team1-id": 8840,
+    "team2-id": 13718,
+    "team1score": 8,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401345,
+    "url": "https://hltv.org/matches/2401345/mongolia-vs-kazakhstan-iesf-world-championship-2026",
+    "date": null,
+    "event": "IESF World Championship 2026",
+    "team1": "Mongolia",
+    "team2": "Kazakhstan",
+    "team1-id": 7050,
+    "team2-id": 5115,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401398,
+    "url": "https://hltv.org/matches/2401398/1jin-vs-feet67-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "1JIN",
+    "team2": "feet67",
+    "team1-id": 14189,
+    "team2-id": 14133,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401397,
+    "url": "https://hltv.org/matches/2401397/marsborne-vs-swole-patrol-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "Marsborne",
+    "team2": "Swole Patrol",
+    "team1-id": 13124,
+    "team2-id": 7726,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401340,
+    "url": "https://hltv.org/matches/2401340/dendele-vs-barca-esl-challenger-league-season-52-south-america-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Finals",
+    "team1": "DENDELE",
+    "team2": "BARCA",
+    "team1-id": 13926,
+    "team2-id": 14107,
+    "team1score": 3,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401388,
+    "url": "https://hltv.org/matches/2401388/without-a-roof-vs-marsborne-nstlga-black-pearl-cup-2026",
+    "date": null,
+    "event": "NSTLGA Black Pearl Cup 2026",
+    "team1": "Without a Roof",
+    "team2": "Marsborne",
+    "team1-id": 6914,
+    "team2-id": 13124,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401400,
+    "url": "https://hltv.org/matches/2401400/lag-vs-kairo-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "LAG",
+    "team2": "Kairo",
+    "team1-id": 11955,
+    "team2-id": 14190,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401399,
+    "url": "https://hltv.org/matches/2401399/exodia-vs-farmville-esea-season-59-north-america-finals",
+    "date": null,
+    "event": "ESEA Season 59 North America Finals",
+    "team1": "EXODIA",
+    "team2": "FarmVille",
+    "team1-id": 14050,
+    "team2-id": 13665,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401197,
+    "url": "https://hltv.org/matches/2401197/bbl-vs-hotu-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "BBL",
+    "team2": "HOTU",
+    "team1-id": 13996,
+    "team2-id": 11581,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401328,
+    "url": "https://hltv.org/matches/2401328/magic-vs-fnatic-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "magic",
+    "team2": "fnatic",
+    "team1-id": 13592,
+    "team2-id": 4623,
+    "team1score": 1,
+    "team2score": 3
+  },
+  {
+    "match-id": 2401296,
+    "url": "https://hltv.org/matches/2401296/alliance-vs-eyeballers-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Alliance",
+    "team2": "EYEBALLERS",
+    "team1-id": 12474,
+    "team2-id": 11737,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401240,
+    "url": "https://hltv.org/matches/2401240/wbt-academy-vs-saw-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "WBT Academy",
+    "team2": "SAW",
+    "team1-id": 13999,
+    "team2-id": 10567,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401198,
+    "url": "https://hltv.org/matches/2401198/envy-vs-wbt-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Envy",
+    "team2": "WBT",
+    "team1-id": 5991,
+    "team2-id": 13683,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401241,
+    "url": "https://hltv.org/matches/2401241/big-academy-vs-famalico-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "BIG Academy",
+    "team2": "Famalicão",
+    "team1-id": 10254,
+    "team2-id": 13364,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401391,
+    "url": "https://hltv.org/matches/2401391/oldboys-pl-vs-vpprodigy-esea-season-59-europe-finals",
+    "date": null,
+    "event": "ESEA Season 59 Europe Finals",
+    "team1": "OLDBOYS PL",
+    "team2": "VP.Prodigy",
+    "team1-id": 13524,
+    "team2-id": 10864,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401254,
+    "url": "https://hltv.org/matches/2401254/infurity-vs-vsters-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "INFURITY",
+    "team2": "Västerås",
+    "team1-id": 8488,
+    "team2-id": 13727,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401392,
+    "url": "https://hltv.org/matches/2401392/bangaranga-vs-trafficpills-esea-season-59-europe-finals",
+    "date": null,
+    "event": "ESEA Season 59 Europe Finals",
+    "team1": "BANGARANGA",
+    "team2": "TrafficPills",
+    "team1-id": 14162,
+    "team2-id": 13981,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401393,
+    "url": "https://hltv.org/matches/2401393/ttg-vs-fish123-esea-season-59-europe-finals",
+    "date": null,
+    "event": "ESEA Season 59 Europe Finals",
+    "team1": "TTG",
+    "team2": "fish123",
+    "team1-id": 14119,
+    "team2-id": 6298,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401390,
+    "url": "https://hltv.org/matches/2401390/falcons-force-vs-borealis-esea-season-59-europe-finals",
+    "date": null,
+    "event": "ESEA Season 59 Europe Finals",
+    "team1": "Falcons Force",
+    "team2": "Borealis",
+    "team1-id": 13321,
+    "team2-id": 14188,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401295,
+    "url": "https://hltv.org/matches/2401295/johnny-speeds-vs-kappa-bar-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Johnny Speeds",
+    "team2": "Kappa Bar",
+    "team1-id": 12604,
+    "team2-id": 11321,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401195,
+    "url": "https://hltv.org/matches/2401195/inner-circle-vs-b8-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Inner Circle",
+    "team2": "B8",
+    "team1-id": 13117,
+    "team2-id": 11241,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401255,
+    "url": "https://hltv.org/matches/2401255/masonic-vs-komanda-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "MASONIC",
+    "team2": "KOMANDA",
+    "team1-id": 10867,
+    "team2-id": 14181,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401196,
+    "url": "https://hltv.org/matches/2401196/state-vs-heroic-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "STATE",
+    "team2": "HEROIC",
+    "team1-id": 13623,
+    "team2-id": 7175,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401239,
+    "url": "https://hltv.org/matches/2401239/zotix-vs-famalico-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "ZOTIX",
+    "team2": "Famalicão",
+    "team1-id": 13797,
+    "team2-id": 13364,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401238,
+    "url": "https://hltv.org/matches/2401238/lazer-cats-vs-big-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "BIG Academy",
+    "team1-id": 12087,
+    "team2-id": 10254,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401334,
+    "url": "https://hltv.org/matches/2401334/ex-alter-ego-vs-tyloo-esl-challenger-league-season-52-asia-pacific-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
+    "team1": "ex-Alter Ego",
+    "team2": "TYLOO",
+    "team1-id": 14175,
+    "team2-id": 4863,
+    "team1score": 3,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401354,
+    "url": "https://hltv.org/matches/2401354/poland-fe-vs-netherlands-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "Poland fe",
+    "team2": "Netherlands fe",
+    "team1-id": 2933,
+    "team2-id": 2937,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401194,
+    "url": "https://hltv.org/matches/2401194/hype-tech-vs-wbt-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Hype Tech",
+    "team2": "WBT",
+    "team1-id": 14147,
+    "team2-id": 13683,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401353,
+    "url": "https://hltv.org/matches/2401353/usa-fe-vs-brazil-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "USA fe",
+    "team2": "Brazil fe",
+    "team1-id": 12440,
+    "team2-id": 12441,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401191,
+    "url": "https://hltv.org/matches/2401191/hotu-vs-luminosity-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HOTU",
+    "team2": "Luminosity",
+    "team1-id": 11581,
+    "team2-id": 6021,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401106,
+    "url": "https://hltv.org/matches/2401106/quazar-vs-spectre-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "QUAZAR",
+    "team2": "Spectre",
+    "team1-id": 11312,
+    "team2-id": 12562,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401193,
+    "url": "https://hltv.org/matches/2401193/9ine-vs-envy-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "9INE",
+    "team2": "Envy",
+    "team1-id": 10278,
+    "team2-id": 5991,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401192,
+    "url": "https://hltv.org/matches/2401192/monte-vs-bbl-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Monte",
+    "team2": "BBL",
+    "team1-id": 11811,
+    "team2-id": 13996,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401237,
+    "url": "https://hltv.org/matches/2401237/famalico-vs-abt-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Famalicão",
+    "team2": "ABT",
+    "team1-id": 13364,
+    "team2-id": 12693,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401375,
+    "url": "https://hltv.org/matches/2401375/flyquest-vs-chinggis-warriors-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "FlyQuest",
+    "team2": "Chinggis Warriors",
+    "team1-id": 12774,
+    "team2-id": 12646,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401343,
+    "url": "https://hltv.org/matches/2401343/lithuania-vs-iran-iesf-world-championship-2026",
+    "date": null,
+    "event": "IESF World Championship 2026",
+    "team1": "Lithuania",
+    "team2": "Iran",
+    "team1-id": 5112,
+    "team2-id": 7044,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401344,
+    "url": "https://hltv.org/matches/2401344/romania-vs-indonesia-iesf-world-championship-2026",
+    "date": null,
+    "event": "IESF World Championship 2026",
+    "team1": "Romania",
+    "team2": "Indonesia",
+    "team1-id": 5105,
+    "team2-id": 6311,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401105,
+    "url": "https://hltv.org/matches/2401105/acend-vs-navi-junior-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Acend",
+    "team2": "NAVI Junior",
+    "team1-id": 13518,
+    "team2-id": 10371,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401341,
+    "url": "https://hltv.org/matches/2401341/kazakhstan-vs-argentina-iesf-world-championship-2026",
+    "date": null,
+    "event": "IESF World Championship 2026",
+    "team1": "Kazakhstan",
+    "team2": "Argentina",
+    "team1-id": 5115,
+    "team2-id": 6208,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401373,
+    "url": "https://hltv.org/matches/2401373/stallions-vs-chinggis-warriors-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Stallions",
+    "team2": "Chinggis Warriors",
+    "team1-id": 14081,
+    "team2-id": 12646,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401342,
+    "url": "https://hltv.org/matches/2401342/mongolia-vs-iraq-iesf-world-championship-2026",
+    "date": null,
+    "event": "IESF World Championship 2026",
+    "team1": "Mongolia",
+    "team2": "Iraq",
+    "team1-id": 7050,
+    "team2-id": 8601,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401371,
+    "url": "https://hltv.org/matches/2401371/flyquest-vs-tyloo-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "FlyQuest",
+    "team2": "TYLOO",
+    "team1-id": 12774,
+    "team2-id": 4863,
+    "team1score": 5,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401368,
+    "url": "https://hltv.org/matches/2401368/chinggis-warriors-vs-tyloo-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Chinggis Warriors",
+    "team2": "TYLOO",
+    "team1-id": 12646,
+    "team2-id": 4863,
+    "team1score": 6,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401336,
+    "url": "https://hltv.org/matches/2401336/marsborne-vs-lag-esl-challenger-league-season-52-north-america-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Finals",
+    "team1": "Marsborne",
+    "team2": "LAG",
+    "team1-id": 13124,
+    "team2-id": 11955,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401367,
+    "url": "https://hltv.org/matches/2401367/flyquest-vs-stallions-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "FlyQuest",
+    "team2": "Stallions",
+    "team1-id": 12774,
+    "team2-id": 14081,
+    "team1score": 13,
+    "team2score": 4
+  },
+  {
+    "match-id": 2401389,
+    "url": "https://hltv.org/matches/2401389/detonate-vs-iowa-stormboar-nstlga-black-pearl-cup-2026",
+    "date": null,
+    "event": "NSTLGA Black Pearl Cup 2026",
+    "team1": "DETONATE",
+    "team2": "Iowa Stormboar",
+    "team1-id": 11336,
+    "team2-id": 13857,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401339,
+    "url": "https://hltv.org/matches/2401339/barca-vs-imperial-esl-challenger-league-season-52-south-america-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Finals",
+    "team1": "BARCA",
+    "team2": "Imperial",
+    "team1-id": 14107,
+    "team2-id": 11655,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401253,
+    "url": "https://hltv.org/matches/2401253/dusty-vs-vsters-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "DUSTY",
+    "team2": "Västerås",
+    "team1-id": 10125,
+    "team2-id": 13727,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401188,
+    "url": "https://hltv.org/matches/2401188/envy-vs-b8-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Envy",
+    "team2": "B8",
+    "team1-id": 5991,
+    "team2-id": 11241,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401189,
+    "url": "https://hltv.org/matches/2401189/heroic-vs-bbl-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HEROIC",
+    "team2": "BBL",
+    "team1-id": 7175,
+    "team2-id": 13996,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401190,
+    "url": "https://hltv.org/matches/2401190/state-vs-luminosity-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "STATE",
+    "team2": "Luminosity",
+    "team1-id": 13623,
+    "team2-id": 6021,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401294,
+    "url": "https://hltv.org/matches/2401294/eyeballers-vs-lilmix-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "EYEBALLERS",
+    "team2": "Lilmix",
+    "team1-id": 11737,
+    "team2-id": 9735,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401187,
+    "url": "https://hltv.org/matches/2401187/wbt-vs-inner-circle-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "WBT",
+    "team2": "Inner Circle",
+    "team1-id": 13683,
+    "team2-id": 13117,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401251,
+    "url": "https://hltv.org/matches/2401251/kuusamo-vs-vsters-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "KUUSAMO",
+    "team2": "Västerås",
+    "team1-id": 13745,
+    "team2-id": 13727,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401327,
+    "url": "https://hltv.org/matches/2401327/fnatic-vs-lfo-10-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "fnatic",
+    "team2": "LFO 10",
+    "team1-id": 4623,
+    "team2-id": 14084,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401234,
+    "url": "https://hltv.org/matches/2401234/zotix-vs-wbt-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "ZOTIX",
+    "team2": "WBT Academy",
+    "team1-id": 13797,
+    "team2-id": 13999,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401236,
+    "url": "https://hltv.org/matches/2401236/m80-vs-big-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "M80",
+    "team2": "BIG Academy",
+    "team1-id": 12376,
+    "team2-id": 10254,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401235,
+    "url": "https://hltv.org/matches/2401235/lazer-cats-vs-saw-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "SAW",
+    "team1-id": 12087,
+    "team2-id": 10567,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401184,
+    "url": "https://hltv.org/matches/2401184/eternal-fire-vs-monte-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Eternal Fire",
+    "team2": "Monte",
+    "team1-id": 11251,
+    "team2-id": 11811,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401183,
+    "url": "https://hltv.org/matches/2401183/hotu-vs-pure-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HOTU",
+    "team2": "PURE",
+    "team1-id": 11581,
+    "team2-id": 13777,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401326,
+    "url": "https://hltv.org/matches/2401326/inner-circle-academy-vs-lfo-10-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Inner Circle Academy",
+    "team2": "LFO 10",
+    "team1-id": 13681,
+    "team2-id": 14084,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401186,
+    "url": "https://hltv.org/matches/2401186/balkan-outlaws-vs-hype-tech-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Balkan Outlaws",
+    "team2": "Hype Tech",
+    "team1-id": 14130,
+    "team2-id": 14147,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401325,
+    "url": "https://hltv.org/matches/2401325/fnatic-vs-magic-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "fnatic",
+    "team2": "magic",
+    "team1-id": 4623,
+    "team2-id": 13592,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401185,
+    "url": "https://hltv.org/matches/2401185/illyrians-vs-9ine-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Illyrians",
+    "team2": "9INE",
+    "team1-id": 11719,
+    "team2-id": 10278,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401232,
+    "url": "https://hltv.org/matches/2401232/wbt-academy-vs-big-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "WBT Academy",
+    "team2": "BIG Academy",
+    "team1-id": 13999,
+    "team2-id": 10254,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401293,
+    "url": "https://hltv.org/matches/2401293/kappa-bar-vs-coinstep-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Kappa Bar",
+    "team2": "Coinstep",
+    "team1-id": 11321,
+    "team2-id": 14136,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401233,
+    "url": "https://hltv.org/matches/2401233/famalico-vs-lazer-cats-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Famalicão",
+    "team2": "Lazer Cats",
+    "team1-id": 13364,
+    "team2-id": 12087,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401180,
+    "url": "https://hltv.org/matches/2401180/b8-vs-monte-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "B8",
+    "team2": "Monte",
+    "team1-id": 11241,
+    "team2-id": 11811,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401179,
+    "url": "https://hltv.org/matches/2401179/envy-vs-eternal-fire-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Envy",
+    "team2": "Eternal Fire",
+    "team1-id": 5991,
+    "team2-id": 11251,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401104,
+    "url": "https://hltv.org/matches/2401104/butterfly-vs-glitch-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Butterfly",
+    "team2": "Glitch",
+    "team1-id": 13908,
+    "team2-id": 14077,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401182,
+    "url": "https://hltv.org/matches/2401182/luminosity-vs-hype-tech-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Luminosity",
+    "team2": "Hype Tech",
+    "team1-id": 6021,
+    "team2-id": 14147,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401292,
+    "url": "https://hltv.org/matches/2401292/brandbergen-shooters-vs-lilmix-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Brandbergen Shooters",
+    "team2": "Lilmix",
+    "team1-id": 11039,
+    "team2-id": 9735,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401181,
+    "url": "https://hltv.org/matches/2401181/state-vs-balkan-outlaws-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "STATE",
+    "team2": "Balkan Outlaws",
+    "team1-id": 13623,
+    "team2-id": 14130,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401366,
+    "url": "https://hltv.org/matches/2401366/stallions-vs-nora-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Stallions",
+    "team2": "Nora",
+    "team1-id": 14081,
+    "team2-id": 14156,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401351,
+    "url": "https://hltv.org/matches/2401351/france-fe-vs-netherlands-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "France fe",
+    "team2": "Netherlands fe",
+    "team1-id": 9752,
+    "team2-id": 2937,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401352,
+    "url": "https://hltv.org/matches/2401352/poland-fe-vs-indonesia-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "Poland fe",
+    "team2": "Indonesia fe",
+    "team1-id": 2933,
+    "team2-id": 14186,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401231,
+    "url": "https://hltv.org/matches/2401231/saw-vs-abt-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "SAW",
+    "team2": "ABT",
+    "team1-id": 10567,
+    "team2-id": 12693,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401333,
+    "url": "https://hltv.org/matches/2401333/nexvoid-vs-tyloo-esl-challenger-league-season-52-asia-pacific-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
+    "team1": "NEXVOID",
+    "team2": "TYLOO",
+    "team1-id": 13667,
+    "team2-id": 4863,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401103,
+    "url": "https://hltv.org/matches/2401103/phantom-vs-donstu-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "Phantom",
+    "team2": "DONSTU",
+    "team1-id": 13173,
+    "team2-id": 13714,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401291,
+    "url": "https://hltv.org/matches/2401291/coinstep-vs-lfo-10-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Coinstep",
+    "team2": "LFO 10",
+    "team1-id": 14136,
+    "team2-id": 14084,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401350,
+    "url": "https://hltv.org/matches/2401350/brazil-fe-vs-portugal-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "Brazil fe",
+    "team2": "Portugal fe",
+    "team1-id": 12441,
+    "team2-id": 2934,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401349,
+    "url": "https://hltv.org/matches/2401349/usa-fe-vs-kyrgyzstan-fe-iesf-women-world-championship-2026",
+    "date": null,
+    "event": "IESF Women World Championship 2026",
+    "team1": "USA fe",
+    "team2": "Kyrgyzstan fe",
+    "team1-id": 12440,
+    "team2-id": 14187,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401364,
+    "url": "https://hltv.org/matches/2401364/maestro-vs-nora-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Maestro",
+    "team2": "Nora",
+    "team1-id": 14112,
+    "team2-id": 14156,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401230,
+    "url": "https://hltv.org/matches/2401230/m80-vs-zotix-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "M80",
+    "team2": "ZOTIX",
+    "team1-id": 12376,
+    "team2-id": 13797,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401362,
+    "url": "https://hltv.org/matches/2401362/6yubojlbl-vs-stallions-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "6yuBoJlbl",
+    "team2": "Stallions",
+    "team1-id": 14079,
+    "team2-id": 14081,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2401360,
+    "url": "https://hltv.org/matches/2401360/nora-vs-stallions-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Nora",
+    "team2": "Stallions",
+    "team1-id": 14156,
+    "team2-id": 14081,
+    "team1score": 7,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401387,
+    "url": "https://hltv.org/matches/2401387/marsborne-vs-iowa-stormboar-nstlga-black-pearl-cup-2026",
+    "date": null,
+    "event": "NSTLGA Black Pearl Cup 2026",
+    "team1": "Marsborne",
+    "team2": "Iowa Stormboar",
+    "team1-id": 13124,
+    "team2-id": 13857,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401359,
+    "url": "https://hltv.org/matches/2401359/6yubojlbl-vs-maestro-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "6yuBoJlbl",
+    "team2": "Maestro",
+    "team1-id": 14079,
+    "team2-id": 14112,
+    "team1score": 13,
+    "team2score": 4
+  },
+  {
+    "match-id": 2401335,
+    "url": "https://hltv.org/matches/2401335/voca-vs-chicken-coop-esl-challenger-league-season-52-north-america-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 North America Finals",
+    "team1": "Voca",
+    "team2": "Chicken Coop",
+    "team1-id": 13499,
+    "team2-id": 13107,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401386,
+    "url": "https://hltv.org/matches/2401386/without-a-roof-vs-detonate-nstlga-black-pearl-cup-2026",
+    "date": null,
+    "event": "NSTLGA Black Pearl Cup 2026",
+    "team1": "Without a Roof",
+    "team2": "DETONATE",
+    "team1-id": 6914,
+    "team2-id": 11336,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401229,
+    "url": "https://hltv.org/matches/2401229/abt-vs-semperfi-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "ABT",
+    "team2": "SemperFi",
+    "team1-id": 12693,
+    "team2-id": 12901,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2401228,
+    "url": "https://hltv.org/matches/2401228/rbls-vs-famalico-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "RBLS",
+    "team2": "Famalicão",
+    "team1-id": 12642,
+    "team2-id": 13364,
+    "team1score": 7,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401338,
+    "url": "https://hltv.org/matches/2401338/dendele-vs-turma-do-pagode-esl-challenger-league-season-52-south-america-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 South America Finals",
+    "team1": "DENDELE",
+    "team2": "Turma do Pagode",
+    "team1-id": 13926,
+    "team2-id": 9686,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401227,
+    "url": "https://hltv.org/matches/2401227/big-academy-vs-semperfi-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "BIG Academy",
+    "team2": "SemperFi",
+    "team1-id": 10254,
+    "team2-id": 12901,
+    "team1score": 16,
+    "team2score": 12
+  },
+  {
+    "match-id": 2401324,
+    "url": "https://hltv.org/matches/2401324/lfo-10-vs-nemesis-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "LFO 10",
+    "team2": "Nemesis",
+    "team1-id": 14084,
+    "team2-id": 8634,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401226,
+    "url": "https://hltv.org/matches/2401226/famalico-vs-abt-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Famalicão",
+    "team2": "ABT",
+    "team1-id": 13364,
+    "team2-id": 12693,
+    "team1score": 13,
+    "team2score": 7
+  },
+  {
+    "match-id": 2401290,
+    "url": "https://hltv.org/matches/2401290/eyeballers-vs-johnny-speeds-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "EYEBALLERS",
+    "team2": "Johnny Speeds",
+    "team1-id": 11737,
+    "team2-id": 12604,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401175,
+    "url": "https://hltv.org/matches/2401175/inner-circle-vs-pure-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Inner Circle",
+    "team2": "PURE",
+    "team1-id": 13117,
+    "team2-id": 13777,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401178,
+    "url": "https://hltv.org/matches/2401178/bbl-vs-9ine-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "BBL",
+    "team2": "9INE",
+    "team1-id": 13996,
+    "team2-id": 10278,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401224,
+    "url": "https://hltv.org/matches/2401224/rbls-vs-abt-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "RBLS",
+    "team2": "ABT",
+    "team1-id": 12642,
+    "team2-id": 12693,
+    "team1score": 8,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401225,
+    "url": "https://hltv.org/matches/2401225/famalico-vs-big-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Famalicão",
+    "team2": "BIG Academy",
+    "team1-id": 13364,
+    "team2-id": 10254,
+    "team1score": 13,
+    "team2score": 5
+  },
+  {
+    "match-id": 2401177,
+    "url": "https://hltv.org/matches/2401177/heroic-vs-illyrians-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HEROIC",
+    "team2": "Illyrians",
+    "team1-id": 7175,
+    "team2-id": 11719,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401176,
+    "url": "https://hltv.org/matches/2401176/hotu-vs-wbt-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HOTU",
+    "team2": "WBT",
+    "team1-id": 11581,
+    "team2-id": 13683,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401249,
+    "url": "https://hltv.org/matches/2401249/dusty-vs-masonic-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "DUSTY",
+    "team2": "MASONIC",
+    "team1-id": 10125,
+    "team2-id": 10867,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401222,
+    "url": "https://hltv.org/matches/2401222/rbls-vs-semperfi-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "RBLS",
+    "team2": "SemperFi",
+    "team1-id": 12642,
+    "team2-id": 12901,
+    "team1score": 16,
+    "team2score": 14
+  },
+  {
+    "match-id": 2401223,
+    "url": "https://hltv.org/matches/2401223/abt-vs-big-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "ABT",
+    "team2": "BIG Academy",
+    "team1-id": 12693,
+    "team2-id": 10254,
+    "team1score": 8,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401323,
+    "url": "https://hltv.org/matches/2401323/inner-circle-academy-vs-metizport-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Inner Circle Academy",
+    "team2": "Metizport",
+    "team1-id": 13681,
+    "team2-id": 11641,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401221,
+    "url": "https://hltv.org/matches/2401221/famalico-vs-semperfi-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Famalicão",
+    "team2": "SemperFi",
+    "team1-id": 13364,
+    "team2-id": 12901,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2401220,
+    "url": "https://hltv.org/matches/2401220/rbls-vs-big-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "RBLS",
+    "team2": "BIG Academy",
+    "team1-id": 12642,
+    "team2-id": 10254,
+    "team1score": 13,
+    "team2score": 11
+  },
+  {
+    "match-id": 2401173,
+    "url": "https://hltv.org/matches/2401173/b8-vs-hype-tech-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "B8",
+    "team2": "Hype Tech",
+    "team1-id": 11241,
+    "team2-id": 14147,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401174,
+    "url": "https://hltv.org/matches/2401174/monte-vs-infinite-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Monte",
+    "team2": "INFINITE",
+    "team1-id": 11811,
+    "team2-id": 10823,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401289,
+    "url": "https://hltv.org/matches/2401289/alliance-vs-kappa-bar-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Alliance",
+    "team2": "Kappa Bar",
+    "team1-id": 12474,
+    "team2-id": 11321,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401247,
+    "url": "https://hltv.org/matches/2401247/masonic-vs-vsters-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "MASONIC",
+    "team2": "Västerås",
+    "team1-id": 10867,
+    "team2-id": 13727,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401246,
+    "url": "https://hltv.org/matches/2401246/kuusamo-vs-dusty-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "KUUSAMO",
+    "team2": "DUSTY",
+    "team1-id": 13745,
+    "team2-id": 10125,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401172,
+    "url": "https://hltv.org/matches/2401172/eternal-fire-vs-state-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Eternal Fire",
+    "team2": "STATE",
+    "team1-id": 11251,
+    "team2-id": 13623,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401320,
+    "url": "https://hltv.org/matches/2401320/nemesis-vs-magic-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Nemesis",
+    "team2": "magic",
+    "team1-id": 8634,
+    "team2-id": 13592,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401171,
+    "url": "https://hltv.org/matches/2401171/envy-vs-balkan-outlaws-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Envy",
+    "team2": "Balkan Outlaws",
+    "team1-id": 5991,
+    "team2-id": 14130,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401217,
+    "url": "https://hltv.org/matches/2401217/lazer-cats-vs-wbt-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "WBT Academy",
+    "team1-id": 12087,
+    "team2-id": 13999,
+    "team1score": 7,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401218,
+    "url": "https://hltv.org/matches/2401218/revenix-vs-astral-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "REVENIX",
+    "team2": "ASTRAL",
+    "team1-id": 13960,
+    "team2-id": 13333,
+    "team1score": 8,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401219,
+    "url": "https://hltv.org/matches/2401219/zotix-vs-next-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "ZOTIX",
+    "team2": "NEXT",
+    "team1-id": 13797,
+    "team2-id": 14182,
+    "team1score": 13,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401322,
+    "url": "https://hltv.org/matches/2401322/lfo-10-vs-pcific-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "LFO 10",
+    "team2": "PCIFIC",
+    "team1-id": 14084,
+    "team2-id": 13054,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401319,
+    "url": "https://hltv.org/matches/2401319/metizport-vs-fnatic-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Metizport",
+    "team2": "fnatic",
+    "team1-id": 11641,
+    "team2-id": 4623,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401215,
+    "url": "https://hltv.org/matches/2401215/lazer-cats-vs-zotix-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "ZOTIX",
+    "team1-id": 12087,
+    "team2-id": 13797,
+    "team1score": 13,
+    "team2score": 11
+  },
+  {
+    "match-id": 2401288,
+    "url": "https://hltv.org/matches/2401288/johnny-speeds-vs-lilmix-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Johnny Speeds",
+    "team2": "Lilmix",
+    "team1-id": 12604,
+    "team2-id": 9735,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401214,
+    "url": "https://hltv.org/matches/2401214/revenix-vs-wbt-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "REVENIX",
+    "team2": "WBT Academy",
+    "team1-id": 13960,
+    "team2-id": 13999,
+    "team1score": 9,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401216,
+    "url": "https://hltv.org/matches/2401216/astral-vs-next-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "ASTRAL",
+    "team2": "NEXT",
+    "team1-id": 13333,
+    "team2-id": 14182,
+    "team1score": 13,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401212,
+    "url": "https://hltv.org/matches/2401212/zotix-vs-revenix-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "ZOTIX",
+    "team2": "REVENIX",
+    "team1-id": 13797,
+    "team2-id": 13960,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2401211,
+    "url": "https://hltv.org/matches/2401211/wbt-academy-vs-astral-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "WBT Academy",
+    "team2": "ASTRAL",
+    "team1-id": 13999,
+    "team2-id": 13333,
+    "team1score": 13,
+    "team2score": 10
+  },
+  {
+    "match-id": 2401287,
+    "url": "https://hltv.org/matches/2401287/eyeballers-vs-brandbergen-shooters-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "EYEBALLERS",
+    "team2": "Brandbergen Shooters",
+    "team1-id": 11737,
+    "team2-id": 11039,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401167,
+    "url": "https://hltv.org/matches/2401167/inner-circle-vs-illyrians-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Inner Circle",
+    "team2": "Illyrians",
+    "team1-id": 13117,
+    "team2-id": 11719,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401168,
+    "url": "https://hltv.org/matches/2401168/heroic-vs-pure-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HEROIC",
+    "team2": "PURE",
+    "team1-id": 7175,
+    "team2-id": 13777,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401213,
+    "url": "https://hltv.org/matches/2401213/lazer-cats-vs-next-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "NEXT",
+    "team1-id": 12087,
+    "team2-id": 14182,
+    "team1score": 13,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401321,
+    "url": "https://hltv.org/matches/2401321/wbt-academy-vs-inner-circle-academy-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "WBT Academy",
+    "team2": "Inner Circle Academy",
+    "team1-id": 13999,
+    "team2-id": 13681,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401169,
+    "url": "https://hltv.org/matches/2401169/hotu-vs-9ine-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "HOTU",
+    "team2": "9INE",
+    "team1-id": 11581,
+    "team2-id": 10278,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401170,
+    "url": "https://hltv.org/matches/2401170/wbt-vs-aimclub-academy-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "WBT",
+    "team2": "aimclub Academy",
+    "team1-id": 13683,
+    "team2-id": 14180,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401209,
+    "url": "https://hltv.org/matches/2401209/lazer-cats-vs-astral-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "ASTRAL",
+    "team1-id": 12087,
+    "team2-id": 13333,
+    "team1score": 16,
+    "team2score": 14
+  },
+  {
+    "match-id": 2401332,
+    "url": "https://hltv.org/matches/2401332/lynn-vision-vs-ex-alter-ego-esl-challenger-league-season-52-asia-pacific-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
+    "team1": "Lynn Vision",
+    "team2": "ex-Alter Ego",
+    "team1-id": 8840,
+    "team2-id": 14175,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401208,
+    "url": "https://hltv.org/matches/2401208/wbt-academy-vs-zotix-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "WBT Academy",
+    "team2": "ZOTIX",
+    "team1-id": 13999,
+    "team2-id": 13797,
+    "team1score": 13,
+    "team2score": 3
+  },
+  {
+    "match-id": 2401365,
+    "url": "https://hltv.org/matches/2401365/100ra-vs-diamond-dogs-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "100RA",
+    "team2": "Diamond Dogs",
+    "team1-id": 13718,
+    "team2-id": 14113,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401210,
+    "url": "https://hltv.org/matches/2401210/next-vs-revenix-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "NEXT",
+    "team2": "REVENIX",
+    "team1-id": 14182,
+    "team2-id": 13960,
+    "team1score": 3,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401101,
+    "url": "https://hltv.org/matches/2401101/forze-reload-vs-tulpar-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "FORZE Reload",
+    "team2": "TulpaR",
+    "team1-id": 12857,
+    "team2-id": 8610,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401286,
+    "url": "https://hltv.org/matches/2401286/lfo-10-vs-kappa-bar-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "LFO 10",
+    "team2": "Kappa Bar",
+    "team1-id": 14084,
+    "team2-id": 11321,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401206,
+    "url": "https://hltv.org/matches/2401206/astral-vs-zotix-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "ASTRAL",
+    "team2": "ZOTIX",
+    "team1-id": 13333,
+    "team2-id": 13797,
+    "team1score": 11,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401205,
+    "url": "https://hltv.org/matches/2401205/lazer-cats-vs-revenix-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "Lazer Cats",
+    "team2": "REVENIX",
+    "team1-id": 12087,
+    "team2-id": 13960,
+    "team1score": 13,
+    "team2score": 9
+  },
+  {
+    "match-id": 2401363,
+    "url": "https://hltv.org/matches/2401363/oasis-vs-diamond-dogs-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "Oasis",
+    "team2": "Diamond Dogs",
+    "team1-id": 14033,
+    "team2-id": 14113,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401207,
+    "url": "https://hltv.org/matches/2401207/next-vs-wbt-academy-roman-imperium-cup-x",
+    "date": null,
+    "event": "Roman Imperium Cup X",
+    "team1": "NEXT",
+    "team2": "WBT Academy",
+    "team1-id": 14182,
+    "team2-id": 13999,
+    "team1score": 1,
+    "team2score": 13
+  },
+  {
+    "match-id": 2401285,
+    "url": "https://hltv.org/matches/2401285/alliance-vs-coinstep-svenska-cupen-2026",
+    "date": null,
+    "event": "Svenska Cupen 2026",
+    "team1": "Alliance",
+    "team2": "Coinstep",
+    "team1-id": 12474,
+    "team2-id": 14136,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401102,
+    "url": "https://hltv.org/matches/2401102/ex-inox-vs-fire-flux-european-pro-league-series-11",
+    "date": null,
+    "event": "European Pro League Series 11",
+    "team1": "ex-INOX",
+    "team2": "Fire Flux",
+    "team1-id": 14116,
+    "team2-id": 12960,
+    "team1score": 0,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401361,
+    "url": "https://hltv.org/matches/2401361/flyquest-vs-100ra-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "FlyQuest",
+    "team2": "100RA",
+    "team1-id": 12774,
+    "team2-id": 13718,
+    "team1score": 13,
+    "team2score": 8
+  },
+  {
+    "match-id": 2401358,
+    "url": "https://hltv.org/matches/2401358/100ra-vs-diamond-dogs-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "100RA",
+    "team2": "Diamond Dogs",
+    "team1-id": 13718,
+    "team2-id": 14113,
+    "team1score": 13,
+    "team2score": 5
+  },
+  {
+    "match-id": 2401357,
+    "url": "https://hltv.org/matches/2401357/flyquest-vs-oasis-zowie-extremesland-asia-open-2026",
+    "date": null,
+    "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+    "team1": "FlyQuest",
+    "team2": "Oasis",
+    "team1-id": 12774,
+    "team2-id": 14033,
+    "team1score": 13,
+    "team2score": 3
+  },
+  {
+    "match-id": 2401252,
+    "url": "https://hltv.org/matches/2401252/komanda-vs-leo-se-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "KOMANDA",
+    "team2": "LEO SE",
+    "team1-id": 14181,
+    "team2-id": 13711,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401318,
+    "url": "https://hltv.org/matches/2401318/pcific-vs-spectre-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "PCIFIC",
+    "team2": "Spectre",
+    "team1-id": 13054,
+    "team2-id": 12562,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401317,
+    "url": "https://hltv.org/matches/2401317/basement-boys-vs-lfo-10-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "BASEMENT BOYS",
+    "team2": "LFO 10",
+    "team1-id": 13181,
+    "team2-id": 14084,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401316,
+    "url": "https://hltv.org/matches/2401316/inner-circle-academy-vs-fire-flux-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Inner Circle Academy",
+    "team2": "Fire Flux",
+    "team1-id": 13681,
+    "team2-id": 12960,
+    "team1score": 2,
+    "team2score": 1
+  },
+  {
+    "match-id": 2401315,
+    "url": "https://hltv.org/matches/2401315/wbt-academy-vs-xmeta-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "WBT Academy",
+    "team2": "XMETA",
+    "team1-id": 13999,
+    "team2-id": 14103,
+    "team1score": 2,
+    "team2score": 0
+  },
+  {
+    "match-id": 2401166,
+    "url": "https://hltv.org/matches/2401166/luminosity-vs-infinite-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Luminosity",
+    "team2": "INFINITE",
+    "team1-id": 6021,
+    "team2-id": 10823,
+    "team1score": 13,
+    "team2score": 5
+  },
+  {
+    "match-id": 2401250,
+    "url": "https://hltv.org/matches/2401250/r-vs-leo-se-ar3na-epicbet-open-season-2",
+    "date": null,
+    "event": "AR3NA Epicbet Open Season 2",
+    "team1": "Þór",
+    "team2": "LEO SE",
+    "team1-id": 11674,
+    "team2-id": 13711,
+    "team1score": 0,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401165,
+    "url": "https://hltv.org/matches/2401165/bbl-vs-wbt-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "BBL",
+    "team2": "WBT",
+    "team1-id": 13996,
+    "team2-id": 13683,
+    "team1score": 13,
+    "team2score": 8
+  },
+  {
+    "match-id": 2401311,
+    "url": "https://hltv.org/matches/2401311/saint-sinners-vs-xmeta-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Saint Sinners",
+    "team2": "XMETA",
+    "team1-id": 13998,
+    "team2-id": 14103,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401314,
+    "url": "https://hltv.org/matches/2401314/young-tigeres-vs-spectre-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "Young TigeRES",
+    "team2": "Spectre",
+    "team1-id": 13796,
+    "team2-id": 12562,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401312,
+    "url": "https://hltv.org/matches/2401312/mouz-nxt-vs-fire-flux-esl-challenger-league-season-52-europe-finals",
+    "date": null,
+    "event": "ESL Challenger League Season 52 Europe Finals",
+    "team1": "MOUZ NXT",
+    "team2": "Fire Flux",
+    "team1-id": 11176,
+    "team2-id": 12960,
+    "team1score": 1,
+    "team2score": 2
+  },
+  {
+    "match-id": 2401164,
+    "url": "https://hltv.org/matches/2401164/monte-vs-infinite-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "Monte",
+    "team2": "INFINITE",
+    "team1-id": 11811,
+    "team2-id": 10823,
+    "team1score": 13,
+    "team2score": 11
+  },
+  {
+    "match-id": 2401163,
+    "url": "https://hltv.org/matches/2401163/aimclub-academy-vs-wbt-digital-crusade-draculan-season-8",
+    "date": null,
+    "event": "Digital Crusade DraculaN Season 8",
+    "team1": "aimclub Academy",
+    "team2": "WBT",
+    "team1-id": 14180,
+    "team2-id": 13683,
+    "team1score": 5,
+    "team2score": 13
+  },
+  {
     "match-id": 2401347,
     "url": "https://hltv.org/matches/2401347/mongolia-vs-romania-iesf-world-championship-2026",
     "date": null,
@@ -3281,7 +5931,57 @@
     "team1-id": 14007,
     "team2-id": 13704,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "NT",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Drama",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "NT",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Drama",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "NT",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Drama",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401330,
@@ -3293,7 +5993,57 @@
     "team1-id": 13667,
     "team2-id": 10087,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "NEXVOID",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Avengers",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "NEXVOID",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Avengers",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(3:9; 9:3) (4:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "NEXVOID",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Avengers",
+          "score": "8",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:2)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401162,
@@ -3305,7 +6055,27 @@
     "team1-id": 6021,
     "team2-id": 11811,
     "team1score": 13,
-    "team2score": 11
+    "team2score": 11,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Luminosity",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "Monte",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:7)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401329,
@@ -3317,7 +6087,57 @@
     "team1-id": 8536,
     "team2-id": 14175,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Ground Zero",
+          "score": "4",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-Alter Ego",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 1:4)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Ground Zero",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-Alter Ego",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(4:8; 6:5)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "Ground Zero",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "ex-Alter Ego",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401202,
@@ -5895,7 +8715,57 @@
     "team1-id": 9942,
     "team2-id": 4863,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "MARKandLARRY",
+          "score": "1",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 0:2)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "MARKandLARRY",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TYLOO",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "MARKandLARRY",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "TYLOO",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401099,
@@ -5907,7 +8777,57 @@
     "team1-id": 11609,
     "team2-id": 12889,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "GenOne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "G2 Ares",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(9:3; 4:3)",
+        "status": "played"
+      },
+      {
+        "map": "Inferno",
+        "team1": {
+          "name": "GenOne",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "G2 Ares",
+          "score": "5",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 5:1)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "GenOne",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "G2 Ares",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401161,
@@ -5919,7 +8839,27 @@
     "team1-id": 13996,
     "team2-id": 14180,
     "team1score": 13,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "BBL",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "aimclub Academy",
+          "score": "1",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:0)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401248,
@@ -5931,7 +8871,57 @@
     "team1-id": 8488,
     "team2-id": 14181,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "INFURITY",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "KOMANDA",
+          "score": "7",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:2)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "INFURITY",
+          "score": "8",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "KOMANDA",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(3:9; 5:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "INFURITY",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "KOMANDA",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 5:7) (4:2)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401310,
@@ -5943,7 +8933,57 @@
     "team1-id": 13592,
     "team2-id": 13999,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "magic",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "WBT Academy",
+          "score": "14",
+          "status": "lost"
+        },
+        "half_scores": "(8:4; 4:8) (4:2)",
+        "status": "played"
+      },
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "magic",
+          "score": "11",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "WBT Academy",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 3:9)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "magic",
+          "score": "16",
+          "status": "won"
+        },
+        "team2": {
+          "name": "WBT Academy",
+          "score": "12",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 5:7) (4:0)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401307,
@@ -5955,7 +8995,57 @@
     "team1-id": 4623,
     "team2-id": 13054,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "fnatic",
+          "score": "10",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "PCIFIC",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(8:4; 2:9)",
+        "status": "played"
+      },
+      {
+        "map": "Anubis",
+        "team1": {
+          "name": "fnatic",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PCIFIC",
+          "score": "6",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 6:1)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "fnatic",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "PCIFIC",
+          "score": "11",
+          "status": "lost"
+        },
+        "half_scores": "(5:7; 8:4)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401309,
@@ -5967,7 +9057,57 @@
     "team1-id": 13681,
     "team2-id": 8634,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Dust2",
+        "team1": {
+          "name": "Inner Circle Academy",
+          "score": "1",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Nemesis",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(1:11; 0:2)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Inner Circle Academy",
+          "score": "14",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Nemesis",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 7:5) (2:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Inner Circle Academy",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Nemesis",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401405,
@@ -8913,7 +12053,57 @@
     "team1-id": 13181,
     "team2-id": 11641,
     "team1score": 0,
-    "team2score": 2
+    "team2score": 2,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "BASEMENT BOYS",
+          "score": "14",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Metizport",
+          "score": "16",
+          "status": "won"
+        },
+        "half_scores": "(5:7; 7:5) (2:4)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "BASEMENT BOYS",
+          "score": "7",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Metizport",
+          "score": "13",
+          "status": "won"
+        },
+        "half_scores": "(6:6; 1:7)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "BASEMENT BOYS",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "Metizport",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401303,
@@ -8925,7 +12115,57 @@
     "team1-id": 8634,
     "team2-id": 14084,
     "team1score": 2,
-    "team2score": 1
+    "team2score": 1,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "Nemesis",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "1",
+          "status": "lost"
+        },
+        "half_scores": "(11:1; 2:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "Nemesis",
+          "score": "15",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "19",
+          "status": "won"
+        },
+        "half_scores": "(7:5; 5:7) (3:7)",
+        "status": "played"
+      },
+      {
+        "map": "Cache",
+        "team1": {
+          "name": "Nemesis",
+          "score": "19",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LFO 10",
+          "score": "16",
+          "status": "lost"
+        },
+        "half_scores": "(7:5; 5:7) (7:4)",
+        "status": "played"
+      }
+    ]
   },
   {
     "match-id": 2401245,
@@ -8937,7 +12177,57 @@
     "team1-id": 14181,
     "team2-id": 13711,
     "team1score": 2,
-    "team2score": 0
+    "team2score": 0,
+    "format": "",
+    "stage": "",
+    "veto": [],
+    "maps": [
+      {
+        "map": "Nuke",
+        "team1": {
+          "name": "KOMANDA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LEO SE",
+          "score": "10",
+          "status": "lost"
+        },
+        "half_scores": "(6:6; 7:4)",
+        "status": "played"
+      },
+      {
+        "map": "Mirage",
+        "team1": {
+          "name": "KOMANDA",
+          "score": "13",
+          "status": "won"
+        },
+        "team2": {
+          "name": "LEO SE",
+          "score": "2",
+          "status": "lost"
+        },
+        "half_scores": "(10:2; 3:0)",
+        "status": "played"
+      },
+      {
+        "map": "Ancient",
+        "team1": {
+          "name": "KOMANDA",
+          "score": "-",
+          "status": "lost"
+        },
+        "team2": {
+          "name": "LEO SE",
+          "score": "-",
+          "status": "lost"
+        },
+        "half_scores": "",
+        "status": "not_played"
+      }
+    ]
   },
   {
     "match-id": 2401244,
